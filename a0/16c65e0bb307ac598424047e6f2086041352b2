@@ -1,0 +1,714 @@
+internal/httpapi/assistant_dsh_shell_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-194
+internal/httpapi/assistant_generation.go
+  s_fb911778f30b73::t_d7c62cc79d709c 22,357-364,443,520-528
+internal/httpapi/bot_interactions.go
+  s_fb911778f30b73::t_d7c62cc79d709c 289-291
+internal/httpapi/room_runs.go
+  s_fb911778f30b73::t_d7c62cc79d709c 380
+chatbot/src/Participants.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 3,19,103-106,129-130,137
+internal/repo/generic_store.go
+  s_fb911778f30b73::t_d7c62cc79d709c 54-58,96-104,195-203,206-210,215,218,227-229
+internal/runner/protocol_cases_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 354
+web/approval_approvers_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-16
+internal/httpapi/assistant_english.go
+  s_fb911778f30b73::t_d7c62cc79d709c 45-46
+scripts/test-install-live.sh
+  s_fb911778f30b73::t_d7c62cc79d709c 29-30
+internal/runtime/conversation_approval_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 26-28,41-49,51,53,58,92,104-105,121
+web/app/hui-select.js
+  s_fb911778f30b73::t_d7c62cc79d709c 230-231,245,252-255,282
+webtest/tests/requirements-navigation.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 83-112
+docs/api/openapi.yaml
+  s_fb911778f30b73::t_d7c62cc79d709c 1345-1346
+internal/gitwork/shared.go
+  s_fb911778f30b73::t_d7c62cc79d709c 40
+internal/httpapi/agent_tool_session.go
+  s_fb911778f30b73::t_d7c62cc79d709c 546
+internal/httpapi/cli_models_probe_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 104
+web/app/evolution-home.js
+  s_fb911778f30b73::t_d7c62cc79d709c 39,59-60
+internal/httpapi/executor_models.go
+  s_fb911778f30b73::t_d7c62cc79d709c 250
+web/rooms.js
+  s_fb911778f30b73::t_d7c62cc79d709c 190,552
+internal/engine/transport_events_cases_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 17,289
+internal/runtime/provider_codex.go
+  s_fb911778f30b73::t_d7c62cc79d709c 158-197,199-201,260,301
+web/app/github-connect.js
+  s_fb911778f30b73::t_d7c62cc79d709c 70,77,82,90
+internal/engine/run_ops.go
+  s_fb911778f30b73::t_d7c62cc79d709c 5,66,69,92,108,121,127,149,161,163,183,211,217-219,221,249,251,300,305-307,317-318,1049-1053
+internal/httpapi/assistant_provider.go
+  s_fb911778f30b73::t_d7c62cc79d709c 70,73-81,83-87
+web/workbench.js
+  s_fb911778f30b73::t_d7c62cc79d709c 180,271,319
+internal/httpapi/generic_workflows_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 703-716
+internal/gitwork/repository_cache_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 69,88,94-99,106,134,148,164,183,194,219
+internal/httpapi/assistant_unfinished.go
+  s_fb911778f30b73::t_d7c62cc79d709c 21,176-178
+internal/domain/assistant_activity.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-112
+internal/runtime/browser_devserver.go
+  s_fb911778f30b73::t_d7c62cc79d709c 29-30,64-74,76,80,99,104,124,127,130,132,141-157
+internal/gitwork/workbranch.go
+  s_fb911778f30b73::t_d7c62cc79d709c 25-33,131,230-246,249-266,269,274,281-299,308,329,335-339
+internal/mcpserver/schema.go
+  s_fb911778f30b73::t_d7c62cc79d709c 10,146-321
+webtest/tests/workbench-credentials.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 94-96,198,202,205-213,216-217,306-410
+web/issues_list_harness_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 161
+internal/httpapi/users.go
+  s_fb911778f30b73::t_d7c62cc79d709c 50,107,125
+internal/runtime/sandbox_docker.go
+  s_fb911778f30b73::t_d7c62cc79d709c 187,273,946-949,957-958,978-988,1004,1008-1015,1390-1416
+chatbot/src/prompt-editor-entry.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 5,65-68
+webtest/tests/access-guides.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 82-85
+web/app/issues.js
+  s_fb911778f30b73::t_d7c62cc79d709c 341,453,456-470,481,512,594-595,616-617,620-642,674,681,687-688,698,726,775
+internal/httpapi/assistant_memory_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-299
+internal/domain/issue.go
+  s_fb911778f30b73::t_d7c62cc79d709c 61-70
+internal/httpapi/assistant_activity.go
+  s_fb911778f30b73::t_d7c62cc79d709c 12-13,15-16,20,24,58,62,66-73,77-89,95,97,107-111,113-118,120-124,126-148,163,185,190,198,202,209-212,216-221,232,236,414
+web/hui_select_auto_test.js
+  s_fb911778f30b73::t_d7c62cc79d709c 103-116
+web/product-v4.css
+  s_fb911778f30b73::t_d7c62cc79d709c 2497-2498,3016,3069-3080,3268-3269,3317
+webtest/tests/i18n-chat-home.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 72-81
+web/app/knowledge.js
+  s_fb911778f30b73::t_d7c62cc79d709c 310,728-732,743
+internal/engine/engine_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 981-983,1000-1002
+compose.yaml
+  s_fb911778f30b73::t_d7c62cc79d709c 46,91
+internal/preview/runner_tunnel.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-134
+internal/runtime/claude_code_subagents.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-124
+web/app/issues-list.css
+  s_fb911778f30b73::t_d7c62cc79d709c 257-263
+internal/runtime/conversation_approval.go
+  s_fb911778f30b73::t_d7c62cc79d709c 82,87,97-99,114,121-144,166-171,255-262,264-327,331-334,339-386,390
+internal/httpapi/assistant_session.go
+  s_fb911778f30b73::t_d7c62cc79d709c 342-345
+internal/httpapi/assistant_workbench_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 153
+internal/repo/requirement_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 113-127
+internal/gitwork/integrate.go
+  s_fb911778f30b73::t_d7c62cc79d709c 48,53-55,93,98-100
+docs/api/collaboration.md
+  s_fb911778f30b73::t_d7c62cc79d709c 88,123-130,228
+internal/runtime/codebuddy_credential_error.go
+  s_fb911778f30b73::t_d7c62cc79d709c 10-11,17-19
+web/app/bots.js
+  s_fb911778f30b73::t_d7c62cc79d709c 159,164,185,196,207-208,211,472,504,527
+internal/domain/workflow.go
+  s_fb911778f30b73::t_d7c62cc79d709c 45-46
+internal/httpapi/assistant_workspace_mode.go
+  s_fb911778f30b73::t_d7c62cc79d709c 30-31
+internal/httpapi/runs.go
+  s_fb911778f30b73::t_d7c62cc79d709c 431,439,447,460-462,585
+web/app/skillhub.js
+  s_fb911778f30b73::t_d7c62cc79d709c 51-55,85-86,89,91,102,107,118,127-128,130,139,192,334,336-337,370,402,421-423,426,495,550-551,571
+chatbot/src/AgentBrowser.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 14,638,655,712,728
+internal/httpapi/agent_tool_mcp.go
+  s_fb911778f30b73::t_d7c62cc79d709c 300-302
+internal/httpapi/assistant.go
+  s_fb911778f30b73::t_d7c62cc79d709c 323-326,482-486,1470,1702-1713,1814,1861,2097-2101
+internal/repo/run_pages_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 178-197
+web/app/flow-canvas.css
+  s_fb911778f30b73::t_d7c62cc79d709c 385-392
+web/app/workbench.js
+  s_fb911778f30b73::t_d7c62cc79d709c 42-43,60-62,72,82,110-113,130-131,133,139,205,210-211,263,266,270,272,278-279,315,374,404-405,434,461-463,510,603,608,616,619-620,622-630,633,640,642,649-654,688,712,717,729,733,738,752,755,780,790,875,1259,1280-1284,1364-1365,1377,1383-1384,1464,1501,1527-1528,1618-1621,1629-1630,1733,2052,2727-2728
+web/assistant_settings_test.js
+  s_fb911778f30b73::t_d7c62cc79d709c 162-215
+internal/runner/control.go
+  s_fb911778f30b73::t_d7c62cc79d709c 5,15,54-55,77-85,87-90,186
+internal/runtime/project_credentials.go
+  s_fb911778f30b73::t_d7c62cc79d709c 28,41,63
+web/app/issue-drawer.js
+  s_fb911778f30b73::t_d7c62cc79d709c 224,280,456,516,518-520,597,607,616-635,884,900,903,949,966,1001,1003,1022,1060
+web/evolution_sop_test.js
+  s_fb911778f30b73::t_d7c62cc79d709c 201
+web/knowledge.js
+  s_fb911778f30b73::t_d7c62cc79d709c 115-116,142,147-148,202,205,229,253,303,336,352,413,472
+web/sop_catalog_test.js
+  s_fb911778f30b73::t_d7c62cc79d709c 32,70-76,142-152
+internal/repo/models.go
+  s_fb911778f30b73::t_d7c62cc79d709c 633-635,908
+internal/engine/lifecycle_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 166-178
+chatbot/src/credentials.js
+  s_fb911778f30b73::t_d7c62cc79d709c 2,52-53,92,136,158,160,164-170,172,174
+internal/httpapi/assistant_background_tasks.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-183
+internal/httpapi/assistant_engine_acp.go
+  s_fb911778f30b73::t_d7c62cc79d709c 79,287-309,312-325
+internal/runner/align.go
+  s_fb911778f30b73::t_d7c62cc79d709c 49
+internal/runtime/git_preparation_fallback_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 76-78,84-91
+internal/engine/sandbox_image_plan_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-101
+internal/runtime/codebuddy_credentials.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-146
+internal/engine/browser.go
+  s_fb911778f30b73::t_d7c62cc79d709c 55-59
+internal/engine/run_state.go
+  s_fb911778f30b73::t_d7c62cc79d709c 5,7,25-32,35-36,43-44,49,57,80-87,89,95-97
+chatbot/src/platform.js
+  s_fb911778f30b73::t_d7c62cc79d709c 105
+internal/domain/assistant_preferences.go
+  s_fb911778f30b73::t_d7c62cc79d709c 37-42,67-69,76-78
+internal/engine/sop_node.go
+  s_fb911778f30b73::t_d7c62cc79d709c 19-29,138,147,172-173,186,195,198,204,257-261,276,281,285,293-297,344
+internal/httpapi/auth_tokens.go
+  s_fb911778f30b73::t_d7c62cc79d709c 18,244,247,252,273,277,285,290,299,314,323,326,331,338,340,342,344,353,356,361,365
+internal/httpapi/bot_identities.go
+  s_fb911778f30b73::t_d7c62cc79d709c 219
+internal/runtime/isolated_image_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 5,110-240
+internal/domain/runner.go
+  s_fb911778f30b73::t_d7c62cc79d709c 192-206,816-818
+web/app/sync-schedule.js
+  s_fb911778f30b73::t_d7c62cc79d709c 127,173-176,781,873,875,896,1130,1154
+web/app.js
+  s_fb911778f30b73::t_d7c62cc79d709c 60-61,675,732-734,846-882,915-929,931-932,2424-2426,2428-2429,2432,2434
+chatbot/tests/activity-trace-groups.test.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 2,4,6-7,22-24,26-41,48-81
+internal/httpapi/assistant_stream.go
+  s_fb911778f30b73::t_d7c62cc79d709c 136-140,155-158,164-167,170-173,191,219-222,231,241,260,278-281,288-292,300-306,312-318,333-336,351,360,379-383,483
+web/app/assistant-settings.js
+  s_fb911778f30b73::t_d7c62cc79d709c 1,3-4,46,164-179,196-198,213-247,253-254,261,264,402-403,454-457,493-495,561-562,565-570,687,821-822,897-900
+web/app/issue-bulk-delete.js
+  s_fb911778f30b73::t_d7c62cc79d709c 49-50,54,56,105,107-108,112-113,135
+webtest/tests/i18n-english-surface.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 35-73,340-421
+internal/engine/node_outcome_finish_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 8-9,12-53
+internal/runtime/command_binding.go
+  s_fb911778f30b73::t_d7c62cc79d709c 111,114-122
+internal/httpapi/assistant_tool_result_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 28-31
+internal/domain/user_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 19-20,27
+internal/gitwork/undelivered.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-183
+internal/runner/repository_checkout.go
+  s_fb911778f30b73::t_d7c62cc79d709c 59-60,76-86
+migrations/044_product_delivery_review_rework.sql
+  s_fb911778f30b73::t_d7c62cc79d709c 6-9,20-24
+web/app/agents.js
+  s_fb911778f30b73::t_d7c62cc79d709c 7-8,15-21,24-32,34,40,67-71,568
+internal/httpapi/english_i18n_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-228
+internal/httpapi/assistant_failure.go
+  s_fb911778f30b73::t_d7c62cc79d709c 90-96,101,105,109,113-115,120-121,125-126,130-132,136-138,142-144,149,151,158,160,166,179,181,185,195-198,204-208,211,213,216,234-236,238,241-243,245-247,252-254,258,260-262,264-266,268,271-277,280,282-284,286-288,290-292,294-296,298-300,306-308,310-311,313-314
+scripts/install-schema-extensions.sh
+  s_fb911778f30b73::t_d7c62cc79d709c 6-7,23
+web/app/sops.js
+  s_fb911778f30b73::t_d7c62cc79d709c 152,160,177-179,187-192,228-229,339-340,342,346,354,376,393,615,658,754,759,765-766
+chatbot/src/sop-designer.js
+  s_fb911778f30b73::t_d7c62cc79d709c 6,79,82-85
+docs/deployment.md
+  s_fb911778f30b73::t_d7c62cc79d709c 72,342,406-407,443-448,450,452
+internal/httpapi/agent_tool_catalog.go
+  s_fb911778f30b73::t_d7c62cc79d709c 276-278,423-425
+internal/repo/assistant_preferences_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 52-120
+internal/httpapi/assistant_effort.go
+  s_fb911778f30b73::t_d7c62cc79d709c 24
+web/app/runs.js
+  s_fb911778f30b73::t_d7c62cc79d709c 77,127,161,223,234,241,247,269-273,277,281,284,286-288,299-300,306-310,337,451,467,469,474-475,495-496,501-503,505,508,524,526,530-556,1337,1442,1487,1515,1727-1729,2423-2436,2441,2443-2448,2451-2453,2456,2461,3015-3058,3060-3066,3068,3070-3072,3074-3083,3087-3092,3094-3095,3098-3104,3106-3108,3111-3127,3129-3141,3143,3149-3150,3152,3154,3156-3157,3166-3171,3179-3186,3208,3211,3214,3216-3217,3328,3351-3353,3365,3436-3446,3497-3500,3580,3582,3587-3591
+internal/engine/run_start.go
+  s_fb911778f30b73::t_d7c62cc79d709c 177
+internal/repo/assistant.go
+  s_fb911778f30b73::t_d7c62cc79d709c 491-493,595-597
+internal/schedule/service.go
+  s_fb911778f30b73::t_d7c62cc79d709c 546-547,557-559
+web/index.html
+  s_fb911778f30b73::t_d7c62cc79d709c 43,378,430,924,1102,1515
+internal/runtime/project_credentials_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 39,43,54,69,79-82,87,93-176,206,224,228
+chatbot/src/IssueContext.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 4,136,138-139,155-156,220-221
+internal/httpapi/issue_dependencies_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-110
+chatbot/tests/subagents.test.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 48-65
+internal/httpapi/assistant_mcp.go
+  s_fb911778f30b73::t_d7c62cc79d709c 173-175,296-298,326-409
+internal/httpapi/assistant_codex_subagents.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-197
+internal/httpapi/assistant_provider_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 96-118,121-122,124-146,254-257
+internal/httpapi/issue_dependencies.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-133
+webtest/tests/issue-model.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 47-50,60,82-83
+internal/engine/node_execute.go
+  s_fb911778f30b73::t_d7c62cc79d709c 241,421-426,446-448
+chatbot/src/ActivityTrace.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 10-12,92-95,101-108,111,114,129,158,316,366-373,375,378-384,387-416,610-623
+chatbot/src/RunAlerts.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 18,168,226,248,250,252-253,265-268,280
+internal/httpapi/assistant_engine_cli.go
+  s_fb911778f30b73::t_d7c62cc79d709c 399,401-403
+internal/runner/repository_clone_watch_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 70-88
+web/app/run-activation.js
+  s_fb911778f30b73::t_d7c62cc79d709c 46
+web/app/flows.js
+  s_fb911778f30b73::t_d7c62cc79d709c 232,481-498,516,533-565,674,765,1061-1068,1074-1075,1094,1308-1309,1319,1424,1426,1445-1446,1459
+internal/domain/user.go
+  s_fb911778f30b73::t_d7c62cc79d709c 5,236-256,265-268,273-282
+internal/application/operations.go
+  s_fb911778f30b73::t_d7c62cc79d709c 25,33,42,45,69,81
+web/app/project-credentials.js
+  s_fb911778f30b73::t_d7c62cc79d709c 68,210-211
+web/app/project-wizard.js
+  s_fb911778f30b73::t_d7c62cc79d709c 105,114,135,137,145-146,274-275,279
+internal/domain/runner_workspace.go
+  s_fb911778f30b73::t_d7c62cc79d709c 178-190
+internal/httpapi/approval_approvers_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-208
+web/platform.css
+  s_fb911778f30b73::t_d7c62cc79d709c 525-536
+webtest/tests/agent-workflow-owner.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 145-322
+internal/httpapi/assistant_workbench.go
+  s_fb911778f30b73::t_d7c62cc79d709c 261-262,273-277,294,306,309,312-314,316-317,368-370,373,413-418,420,422,433-443,450,454,458-473,476,478,485
+chatbot/src/runs.js
+  s_fb911778f30b73::t_d7c62cc79d709c 14,17-19
+internal/repo/issue_dependencies.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-87
+internal/repo/issue_dependencies_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-63
+web/app/assistant-settings.css
+  s_fb911778f30b73::t_d7c62cc79d709c 102-114
+web/app/assistant-models.js
+  s_fb911778f30b73::t_d7c62cc79d709c 260
+internal/engine/undelivered_work_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-199
+internal/mcpserver/server_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 229-260
+chatbot/tests/hooks.test.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 161,173-174,177-178
+internal/runner/preview_tunnel.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-98
+web/app/hui-date.js
+  s_fb911778f30b73::t_d7c62cc79d709c 12-16,104,107,111,119-120,160,164,168,177-182,188
+webtest/tests/runs-detail.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 41-122,770-810,827-830
+internal/gitwork/repository_cache.go
+  s_fb911778f30b73::t_d7c62cc79d709c 50,85
+internal/domain/approvers.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-142
+internal/locale/messages.en.json
+  s_fb911778f30b73::t_d7c62cc79d709c 17,209-210
+internal/httpapi/assistant_preferences.go
+  s_fb911778f30b73::t_d7c62cc79d709c 15-16,23,26,35-38,41,46,54,58-78,83-84,86,92-159,164,167,183,198,208,213,220,224,270-274,294,299,305,339,343,345,349,356-360,362,367,370,375,378,383-387,389,392,397-401,403,407,410,415-419,427,431,434,438
+internal/domain/issue_dependency.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-228
+web/sops_harness_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 80
+chatbot/src/SidebarPreview.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 3,18
+chatbot/src/activity.js
+  s_fb911778f30b73::t_d7c62cc79d709c 137,139,276-278,282-291,323,402,405,408-416,422-429,433
+internal/runner/daemon.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1067,1165,1284,1294-1299,1422-1427,1435,1440,1446,1449,1458-1467,1470-1486,1507,1538-1540,1567-1569,1641
+web/approval_approvers_test.js
+  s_fb911778f30b73::t_d7c62cc79d709c 1-88
+web/assets_detail_test.js
+  s_fb911778f30b73::t_d7c62cc79d709c 29
+web/run_queue_test.js
+  s_fb911778f30b73::t_d7c62cc79d709c 27-31,33,37-69,93-98,165,217-220
+chatbot/src/SopRunPanel.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 131
+web/sync.css
+  s_fb911778f30b73::t_d7c62cc79d709c 301
+internal/domain/run_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 8-24
+internal/httpapi/runner_preview_integration_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-234
+internal/repo/users.go
+  s_fb911778f30b73::t_d7c62cc79d709c 343-356
+internal/httpapi/assistant_cli_subagent_lifecycle_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-188
+internal/repo/assistant_activity_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-107
+chatbot/src/styles.css
+  s_fb911778f30b73::t_d7c62cc79d709c 4779,4783-4786,4789,4791-4792
+internal/runtime/agent_cli_cursor_subagents.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-284
+internal/httpapi/issue_routes.go
+  s_fb911778f30b73::t_d7c62cc79d709c 357
+web/app/issue-model.js
+  s_fb911778f30b73::t_d7c62cc79d709c 201,290,318,352,473-499,509,521,534,541-542,688,690,692,729,732-733,754,756-757,759-761,774
+internal/httpapi/assistant_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 31-56
+internal/runtime/agent_cli_cursor_subagents_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-50
+internal/repo/requirement.go
+  s_fb911778f30b73::t_d7c62cc79d709c 312-315,320-322,341,483-488,508,528
+webtest/tests/i18n-pages.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 58-59
+web/app/composer.js
+  s_fb911778f30b73::t_d7c62cc79d709c 242-243,328,486,540
+chatbot/tests/activity-trace-waiting.test.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 3,138-173
+internal/httpapi/assistant_session_recent_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 266,269-272
+internal/httpapi/browser.go
+  s_fb911778f30b73::t_d7c62cc79d709c 64,67,69-79,100-102
+chatbot/tests/components.test.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 184-210
+internal/runner/daemon_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 28,37,44,55,64,74
+internal/runtime/git_preparation_fallback.go
+  s_fb911778f30b73::t_d7c62cc79d709c 25-26
+web/app/evolution-review.js
+  s_fb911778f30b73::t_d7c62cc79d709c 8,39-40,53-54,66,74,84,87,100
+internal/repo/store_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 82-101
+internal/engine/repository_workspace_new_branch_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 33,53-55,182-184
+internal/repo/assistant_shared.go
+  s_fb911778f30b73::t_d7c62cc79d709c 209-211,267-269
+internal/httpapi/agent_tool_language.go
+  s_fb911778f30b73::t_d7c62cc79d709c 16
+web/app/mcp.js
+  s_fb911778f30b73::t_d7c62cc79d709c 314
+chatbot/src/ExecutionMachinePicker.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 6,49-53,55-56
+internal/httpapi/assistant_native_approval.go
+  s_fb911778f30b73::t_d7c62cc79d709c 187-190,198-200
+internal/repo/product_review_rework_migration_mysql_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-111
+scripts/test-install.py
+  s_fb911778f30b73::t_d7c62cc79d709c 46,712-714
+web/app/dashboards.js
+  s_fb911778f30b73::t_d7c62cc79d709c 10-11
+migrations/054_assistant_activity_chunks.sql
+  s_fb911778f30b73::t_d7c62cc79d709c 1-9
+web/app/projects.js
+  s_fb911778f30b73::t_d7c62cc79d709c 122,233,243-244,287-288,292,499-500,569,723,736,742,750,821
+web/i18n.js
+  s_fb911778f30b73::t_d7c62cc79d709c 163-164,272-274,277-278
+internal/runner/client.go
+  s_fb911778f30b73::t_d7c62cc79d709c 17,293-308,321,329-331,333
+internal/runtime/dsh_subagent_tool_policy.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 1-14
+internal/httpapi/runner_ws.go
+  s_fb911778f30b73::t_d7c62cc79d709c 19,104-106,159-163,320,421-425,664,683-687
+internal/httpapi/agent_tool_memory.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-73
+internal/runtime/codebuddy_credentials_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-71
+internal/gitwork/git.go
+  s_fb911778f30b73::t_d7c62cc79d709c 146-188
+web/app/access.js
+  s_fb911778f30b73::t_d7c62cc79d709c 445
+internal/httpapi/workflow_publish_dag_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-64
+internal/domain/assistant.go
+  s_fb911778f30b73::t_d7c62cc79d709c 42-43,74
+internal/httpapi/assistant_proposals.go
+  s_fb911778f30b73::t_d7c62cc79d709c 17,181,183,228-271,275-277
+internal/engine/repository_workspace.go
+  s_fb911778f30b73::t_d7c62cc79d709c 144-147,204-207,210,214,225,295-296,302,310,473-483,563-565,568-577
+internal/httpapi/issues_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 2200
+internal/runtime/conversation_zcode.go
+  s_fb911778f30b73::t_d7c62cc79d709c 44-45,114-115
+web/app/approvals.js
+  s_fb911778f30b73::t_d7c62cc79d709c 147,161,203-256,261-262,317,397-398,638-640,654,740-745,773,775
+chatbot/src/useChat.js
+  s_fb911778f30b73::t_d7c62cc79d709c 15,222-225,228-229,1817
+e2e/layout/agent-list-layout.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 1-50
+webtest/tests/flows-editor.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 149-198
+internal/runtime/cursor_models_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 175-188
+web/app/repo_drawer.js
+  s_fb911778f30b73::t_d7c62cc79d709c 132
+web/app/evolution-story.js
+  s_fb911778f30b73::t_d7c62cc79d709c 29,41,80,82,159-160,167-168,186,203,337,341,343-345,350,378
+internal/engine/runner_dispatch.go
+  s_fb911778f30b73::t_d7c62cc79d709c 271-272,435,452
+webtest/tests/issue-drawer-actions.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 95-96,101-102
+internal/runtime/agent_cli_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 199-240,349
+internal/httpapi/assistant_subagents.go
+  s_fb911778f30b73::t_d7c62cc79d709c 18-19,21,90,93,101-104,107-111,113-120,122,129-132,140-182,184-185,189-190,193,202-203,356-365,368-370,377-385,388-399,406-449,497
+internal/engine/run_preflight.go
+  s_fb911778f30b73::t_d7c62cc79d709c 66,72,78,84,136,162,190-192,235
+web/syntax_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 91,673-689,2400
+internal/engine/node_outcome.go
+  s_fb911778f30b73::t_d7c62cc79d709c 11,413,417,425-428,430-441,443,446-447,450,454,464,466
+internal/gitwork/shared_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 20-28,44-46
+internal/gitwork/clone.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-49
+chatbot/src/SandboxPicker.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 4,25-30,44
+internal/httpapi/issues.go
+  s_fb911778f30b73::t_d7c62cc79d709c 309-313,383,385,388-404,687-697
+internal/httpapi/runner_preview.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-189
+internal/repo/assistant_activity.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-209
+internal/httpapi/assistant_models.go
+  s_fb911778f30b73::t_d7c62cc79d709c 54-55,123-132,194,356,385-386,395,397,400-401,410,442-444
+internal/repo/catalog.go
+  s_fb911778f30b73::t_d7c62cc79d709c 731-733,758-760,762-766,1272
+internal/httpapi/assistant_codebuddy_default_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 9-10,94-314,350-420
+internal/runtime/conversation_subagent_journal_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-76
+internal/runtime/sandbox_local.go
+  s_fb911778f30b73::t_d7c62cc79d709c 34
+internal/runtime/agent_cli_stream.go
+  s_fb911778f30b73::t_d7c62cc79d709c 10-11,20,34-36,68-72,130-150,224-229,287-291,295-302,304,306,311-327,329,334-337,347-354,362-364,368-372,376-378,392-418,507-513,574-581,604-615,791-792,823-824,873-876,909-916,919-929,940-972,1042-1047,1073-1085,1087-1116,1147-1181
+CHANGELOG.md
+  s_fb911778f30b73::t_d7c62cc79d709c 5-11
+internal/repo/generic_store_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 80-101
+migrations/seed/001_public_catalog.sql
+  s_fb911778f30b73::t_d7c62cc79d709c 10
+web/evolution.js
+  s_fb911778f30b73::t_d7c62cc79d709c 26-31,61,69,138-139,163,239,241,269,322,345,347-348,351,354,405,427,429-430,442,452,456,467,476,490,501,506,589,658,698,702,715,725-726,728,741,753,775,785,798,858,860-864,866,1086-1088,1090-1091,1093,1115,1130,1137-1138,1166-1167,1170-1171,1183,1193,1255,1275,1282,1305,1320,1326,1364,1378,1384,1396,1409,1417,1422
+internal/runtime/agent_cli_antigravity_subagents_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-62
+internal/mcpserver/schema_helpers_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 5,113-230
+internal/httpapi/catalog.go
+  s_fb911778f30b73::t_d7c62cc79d709c 365,371-380,399,403,407,428,431,927-943,945,957,961,965,1015,1051,1055,1156-1160,1163,1168,1178,1182,1192,1198,1206,1282,1315-1317,1460,1464,1469,1480,1514,1557,1583,1585,1599,1617,1637,1653,1707-1725
+internal/runtime/agent_cli_zcode_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 123-124,133-134,150,434-460
+internal/gitwork/undelivered_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-241
+local/tools/tcmcp/pyproject.toml
+  s_fb911778f30b73::t_d7c62cc79d709c 9-10
+migrations/055_assistant_skills_memory.sql
+  s_fb911778f30b73::t_d7c62cc79d709c 1-31
+internal/runtime/agent_cli.go
+  s_fb911778f30b73::t_d7c62cc79d709c 141-142,214-219,562,588-592,634,636,642-650,695,743-749
+internal/domain/approvers_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-95
+internal/engine/workflow_validate_split_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 51-59,62-63,66-67,70-71
+chatbot/src/ReferenceInput.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 11,82
+internal/domain/run.go
+  s_fb911778f30b73::t_d7c62cc79d709c 174,207-210,303-305
+internal/engine/prompt.go
+  s_fb911778f30b73::t_d7c62cc79d709c 72-78
+internal/httpapi/assistant_engine_agentcli.go
+  s_fb911778f30b73::t_d7c62cc79d709c 36-38,103-107
+internal/httpapi/assistant_engine_codex_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 103,112,229-277
+internal/engine/repository_cache.go
+  s_fb911778f30b73::t_d7c62cc79d709c 15,20,24
+internal/httpapi/assistant_workspace_mode_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 16,20-36,616-633
+internal/engine/workflow_graph.go
+  s_fb911778f30b73::t_d7c62cc79d709c 194-197,213,215
+internal/httpapi/assistant_generation_recorder.go
+  s_fb911778f30b73::t_d7c62cc79d709c 22-30,98-103
+chatbot/src/SidePanel.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 261,263,265-266,268,270,272,274-275,284-286,292-293,297,338,340,463-464,531,535,559,704,710,719,741,845
+internal/httpapi/dispatch.go
+  s_fb911778f30b73::t_d7c62cc79d709c 52,61-63,230
+internal/gitwork/gitwork_cases_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 138
+internal/mcpserver/server.go
+  s_fb911778f30b73::t_d7c62cc79d709c 360-362,366,371-376
+internal/repo/public_catalog_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 121-136
+internal/engine/run_state_err_guard_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 99-101,105-106
+internal/httpapi/assistant_engine_codex.go
+  s_fb911778f30b73::t_d7c62cc79d709c 34,39-41,44-46,48,102-103,119-140,157,159-160,162,209-210,305,328,330,340,343-344,353,383-384,387,389-400,408-413,423,442,445,449
+internal/httpapi/assistant_mcp_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 326-357
+internal/httpapi/assistant_approval.go
+  s_fb911778f30b73::t_d7c62cc79d709c 141-168,176,183
+chatbot/src/engines.js
+  s_fb911778f30b73::t_d7c62cc79d709c 1-2,64-65,103,105
+internal/gitwork/workbranch_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 136-205
+chatbot/src/App.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 579,772-775,1210,1213,1221,1231,1247,1298,1375,1639,1824-1827,1857-1858,2029,2060-2061,2067-2068,2136,2730-2733,2819-2822,2878,2894-2895,2905-2906,3295,3333-3336,3404
+internal/httpapi/assistant_subagents_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 14,20-21,144,161-221,465-551,586,688-807
+internal/engine/undelivered_work.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-172
+internal/repo/assistant_preferences.go
+  s_fb911778f30b73::t_d7c62cc79d709c 10-11,30-34,58-66,69-74,94-100,108-110,116-130,135-154
+internal/httpapi/codebuddy_enterprise_models.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-97
+internal/repo/codebuddy_sponsor.go
+  s_fb911778f30b73::t_d7c62cc79d709c 129
+internal/runner/repository_cache.go
+  s_fb911778f30b73::t_d7c62cc79d709c 15,20,25
+internal/httpapi/assistant_activity_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 7,15,31-183,210-264
+internal/runtime/conversation_process_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 66-85,127-163
+web/app/obs-charts.js
+  s_fb911778f30b73::t_d7c62cc79d709c 454
+internal/httpapi/assistant_proposals_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 375,395,399,402,477,502
+internal/httpapi/assistant_engines.go
+  s_fb911778f30b73::t_d7c62cc79d709c 129-130,132-134,303-305,309-318,353-358,361,364-365,369,374,376,378,409-410,462-464,486,499,504,507,511-514,516,522-528
+web/app/sop-catalog.css
+  s_fb911778f30b73::t_d7c62cc79d709c 33,133,137-144
+web/bot-approve.js
+  s_fb911778f30b73::t_d7c62cc79d709c 56
+internal/runtime/agent_cli_kimi_subagents.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-184
+chatbot/tests/i18n-english.test.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 16-17,436-462
+internal/httpapi/project_write_access.go
+  s_fb911778f30b73::t_d7c62cc79d709c 6,239-350
+internal/repo/runs.go
+  s_fb911778f30b73::t_d7c62cc79d709c 12,241-243,458-462,798-828,1149-1153,1162,1165,1175,1193,1220,1224,2328-2337,2340
+internal/httpapi/assistant_native_session_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 105-114,233,353-392
+internal/repo/issue_images.go
+  s_fb911778f30b73::t_d7c62cc79d709c 45-55,58-59
+web/app/evolution-simple.js
+  s_fb911778f30b73::t_d7c62cc79d709c 29,41,54
+web/app/flow-palette.js
+  s_fb911778f30b73::t_d7c62cc79d709c 61-64,66,74-78,80
+web/runs_row_spacing_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 28,48-54
+chatbot/src/SopDesigner.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 12,20-21,363,426,486-487,524
+chatbot/src/presentation.js
+  s_fb911778f30b73::t_d7c62cc79d709c 1-2,53
+chatbot/src/ArtifactPanel.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 472-473,489-490,505-506,671-672
+internal/httpapi/cli_models_probe.go
+  s_fb911778f30b73::t_d7c62cc79d709c 26,101,106-116,118-119,121,126-128,130,204-227,232,237-239
+internal/runner/repository_checkout_new_branch_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 16,24-26,30,35-90,97,108-110
+internal/runtime/agent_cli_deepseek_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 6,13-43
+internal/httpapi/browser_devserver.go
+  s_fb911778f30b73::t_d7c62cc79d709c 6,197-201,217-238,452-454
+e2e/unit/flow-designer.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 54
+internal/httpapi/server.go
+  s_fb911778f30b73::t_d7c62cc79d709c 31,222,388,743,934,937,939,995-1006,1009-1011
+internal/runtime/conversation_process.go
+  s_fb911778f30b73::t_d7c62cc79d709c 87,189-208,255,664-671,707-718,750-754,873-901,906-914,916-919,921-923,926-929,954-978
+chatbot/src/RichContent.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 630-631,642,646-665,671,683-688,818,1026
+internal/httpapi/platform_settings.go
+  s_fb911778f30b73::t_d7c62cc79d709c 13,26,50,63,73,86,99,142,145,149,195,197,203,207,228-232,241,247,250,264,268,275-276,308,320-321,326,329,340
+chatbot/src/SubagentSession.jsx
+  s_fb911778f30b73::t_d7c62cc79d709c 4,6,10,19-20,31-73,77,123-133
+chatbot/src/turn-navigator.js
+  s_fb911778f30b73::t_d7c62cc79d709c 15,136
+internal/engine/runner_dispatch_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 97-132
+internal/runtime/agent_cli_zcode.go
+  s_fb911778f30b73::t_d7c62cc79d709c 36-37,71-72,143-153,158-173,175-209,211,213-229,248,254-258,270-274
+internal/runtime/sandbox_process.go
+  s_fb911778f30b73::t_d7c62cc79d709c 202
+internal/engine/sop_executors.go
+  s_fb911778f30b73::t_d7c62cc79d709c 10,249-253,294-298
+internal/httpapi/issue_images.go
+  s_fb911778f30b73::t_d7c62cc79d709c 30-34
+internal/runtime/conversation_assets.go
+  s_fb911778f30b73::t_d7c62cc79d709c 158,163,175-213,216-218
+web/i18n-en.js
+  s_fb911778f30b73::t_d7c62cc79d709c 1,29,166-167,197-201,978-989,2369-2374,2710,2793,3135-3159,3237-3243,4288,4290,4293,4295,4298-4309,4830-6166
+internal/runtime/sandbox_image_cache.go
+  s_fb911778f30b73::t_d7c62cc79d709c 84
+web/app/observability.js
+  s_fb911778f30b73::t_d7c62cc79d709c 195,836,840,847-849,858-860,862,1025-1027,1141,1154,1183,1192-1193,1195,1203,1213,1216-1219,1829-1830,1861
+internal/repo/issues.go
+  s_fb911778f30b73::t_d7c62cc79d709c 259-260,348
+internal/domain/issue_dependency_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-103
+internal/runtime/provider_agentcli.go
+  s_fb911778f30b73::t_d7c62cc79d709c 431-433
+webtest/tests/runs-child-sop-cache.test.mjs
+  s_fb911778f30b73::t_d7c62cc79d709c 1-417
+internal/httpapi/assistant_activity_view.go
+  s_fb911778f30b73::t_d7c62cc79d709c 7,10,21,28,45-53,69-145
+internal/httpapi/runner_preview_queue.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-141
+docs/conversation-workspaces.md
+  s_fb911778f30b73::t_d7c62cc79d709c 67-69
+web/orchestrate.js
+  s_fb911778f30b73::t_d7c62cc79d709c 626,628
+internal/runtime/agent_cli_antigravity_subagents.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-235
+internal/engine/integrate_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 112-113,119,140-142
+internal/httpapi/runner_preview_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-131
+web/app/evolution-sop.js
+  s_fb911778f30b73::t_d7c62cc79d709c 337,1317,1320-1321,1666,1762
+internal/runtime/conversation_zcode_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 95
+internal/domain/workflow_graph.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-48
+internal/domain/runner_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 122-138
+internal/runtime/conversation_journal.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-44
+web/app/assets.js
+  s_fb911778f30b73::t_d7c62cc79d709c 16,50-56,59,120,135-136,141,177-179,195,300,501-504,508-509,525,703,720,722,729,746
+internal/httpapi/assistant_process.go
+  s_fb911778f30b73::t_d7c62cc79d709c 243-247,310-314,748
+internal/httpapi/assistant_direct_write_scope_test.go
+  s_fb911778f30b73::t_d7c62cc79d709c 1-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a016c65e0bb307ac598424047e6f2086041352b2",
+  "prompts": {},
+  "humans": {
+    "h_6c09b49eec510c": {
+      "author": "yangks3 <yangks3@lenovo.com>"
+    }
+  },
+  "sessions": {
+    "s_fb911778f30b73": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_db00dee4bffeJQYn5jm6eo45Nm",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
