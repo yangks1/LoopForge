@@ -1,0 +1,18 @@
+internal/runtime/agent_cli.go
+  h_6c09b49eec510c 398
+internal/runtime/agent_cli_flags.go
+  h_6c09b49eec510c 1-99
+internal/runtime/agent_cli_flags_test.go
+  h_6c09b49eec510c 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0098d6ffd5fb44f933f5ca10ef3482254e37456a",
+  "prompts": {},
+  "humans": {
+    "h_6c09b49eec510c": {
+      "author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
