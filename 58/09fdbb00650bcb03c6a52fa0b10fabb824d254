@@ -1,0 +1,24 @@
+web/app/flow-canvas.css
+  s_57f3829153e611::t_2a38794b43e535 144
+web/bots.css
+  s_57f3829153e611::t_a7cea0363562b5 4-9
+web/index.html
+  s_57f3829153e611::t_b5afe8671f9ae5 503
+  s_57f3829153e611::t_ab4580e4c11412 599
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5809fdbb00650bcb03c6a52fa0b10fabb824d254",
+  "prompts": {},
+  "sessions": {
+    "s_57f3829153e611": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_da4b570e0ffez3klFzNENkI1C3",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
