@@ -77,13 +77,16 @@ type WorkflowNode struct {
 	JoinRule        string             `json:"joinRule,omitempty"`
 	DefaultTarget   string             `json:"defaultTarget,omitempty"`
 	RejectTo        string             `json:"rejectTo,omitempty"`
-	OnFailure       string             `json:"onFailure,omitempty"`     // fail, reject
-	RetryStrategy   string             `json:"retryStrategy,omitempty"` // targeted_fix, full_redo
-	CarryOver       []string           `json:"carryOver,omitempty"`
-	MaxAttempts     int                `json:"maxAttempts"`
-	MaxReworks      int                `json:"maxReworks"`
-	Notifications   []NodeNotification `json:"notifications,omitempty"`
-	Position        Position           `json:"position"`
+	// ReworkTargets are the additional upstream nodes an agent may choose when
+	// it submits a "rework" decision. RejectTo stays the default target.
+	ReworkTargets []string           `json:"reworkTargets,omitempty"`
+	OnFailure     string             `json:"onFailure,omitempty"`     // fail, reject
+	RetryStrategy string             `json:"retryStrategy,omitempty"` // targeted_fix, full_redo
+	CarryOver     []string           `json:"carryOver,omitempty"`
+	MaxAttempts   int                `json:"maxAttempts"`
+	MaxReworks    int                `json:"maxReworks"`
+	Notifications []NodeNotification `json:"notifications,omitempty"`
+	Position      Position           `json:"position"`
 }
 
 // ValidateWorkflowRunnerBindings limits machine bindings to executable project nodes.
