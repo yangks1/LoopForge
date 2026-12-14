@@ -1,0 +1,19 @@
+docs/proposals/dynamic-rework-targets.md
+  s_569bd4f2f36cee::t_dea8c4fd564f98 1-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6a213ce15aba2390a95e981ae8e43804aa390c82",
+  "prompts": {},
+  "sessions": {
+    "s_569bd4f2f36cee": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8a87ddd1ffeypvvnP0P4gHfbN",
+        "model": "unknown"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
