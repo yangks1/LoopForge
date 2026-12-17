@@ -1,0 +1,81 @@
+internal/httpapi/runners.go
+  s_0e6483b4859e79::t_d6cb8adb392803 483-487,908,914-923,960,966,970-974
+docs/deployment.md
+  s_0e6483b4859e79::t_d6cb8adb392803 314-319
+internal/runner/managed_cli_selection_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 14,62-64,66,68,72-74
+internal/runner/daemon_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 612,622-624,639,648-650
+web/app/runners.js
+  s_0e6483b4859e79::t_d6cb8adb392803 120
+Dockerfile
+  s_0e6483b4859e79::t_d6cb8adb392803 13
+internal/domain/runner.go
+  s_0e6483b4859e79::t_d6cb8adb392803 194-197,323-333,345-346
+internal/httpapi/repository_ssh_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 314
+go.mod
+  s_0e6483b4859e79::t_d6cb8adb392803 3,18,20-22
+internal/runner/maintenance.go
+  s_0e6483b4859e79::t_d6cb8adb392803 184
+internal/runner/cli_update.go
+  s_0e6483b4859e79::t_d6cb8adb392803 106
+cmd/agentflow-runner/main.go
+  s_0e6483b4859e79::t_d6cb8adb392803 35,68
+internal/engine/runner_auto_assign_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 162
+internal/repo/runners.go
+  s_0e6483b4859e79::t_d6cb8adb392803 423-424,457,461,464-467
+Makefile
+  s_0e6483b4859e79::t_d6cb8adb392803 4
+internal/repo/runners_cases_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 57,81
+third_party/go/THIRD_PARTY_NOTICES.txt
+  s_0e6483b4859e79::t_d6cb8adb392803 5764,5876,5932,5988,6044,6100,6156,6212
+internal/runner/daemon.go
+  s_0e6483b4859e79::t_d6cb8adb392803 46-47,78,193,340,377,381,466-489,491,493-536,541-577,599,642-643,645-655,659,665-670,673,1723
+internal/runner/control.go
+  s_0e6483b4859e79::t_d6cb8adb392803 169-172
+deploy/bind_cli_docker_runner_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 43,46,245-247,384-396
+deploy/bind-cli.sh
+  s_0e6483b4859e79::t_d6cb8adb392803 961-963,972-975
+  s_0e6483b4859e79::t_ab24c975ede234 75-86
+.env.example
+  s_0e6483b4859e79::t_98a7581a9e1624 35-38
+internal/runner/concurrency_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 1-352
+internal/httpapi/runner_ws.go
+  s_0e6483b4859e79::t_d6cb8adb392803 618-621
+internal/httpapi/runners_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 1059-1066,1068,1075-1087
+  s_0e6483b4859e79::t_0834efff583049 801
+internal/repo/runner_store_test.go
+  s_0e6483b4859e79::t_d6cb8adb392803 116,147,166
+README.zh-CN.md
+  s_0e6483b4859e79::t_d6cb8adb392803 139
+webtest/tests/i18n-runners.test.mjs
+  s_0e6483b4859e79::t_d6cb8adb392803 79
+README.md
+  s_0e6483b4859e79::t_d6cb8adb392803 138
+internal/runner/client.go
+  s_0e6483b4859e79::t_d6cb8adb392803 144,179,183,187,191-196
+webtest/tests/mcp-sops-runners.test.mjs
+  s_0e6483b4859e79::t_d6cb8adb392803 178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "03567a9620618a4b49eaa7fea2a8b8dc8a4c2ce1",
+  "prompts": {},
+  "sessions": {
+    "s_0e6483b4859e79": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7bc278beffdFtDSB5InBaqNd2",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
