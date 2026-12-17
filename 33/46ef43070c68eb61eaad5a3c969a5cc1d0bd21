@@ -1,0 +1,291 @@
+scripts/gen_sdd_default_seed.py
+  s_5f32d97c56d7bc::t_897344ef59495e 1-1016
+migrations/seed/024_sdd_auto.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-210
+internal/engine/prompt.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 95,104-108,163-189
+deploy/bind-cli.sh
+  s_b9c906e4338db9::t_ff9acde2153bb2 36
+  s_b9c906e4338db9::t_9b3d36b0068695 75-84
+  s_b9c906e4338db9::t_0509ed16803240 14
+docs/proposals/sdd-team-failure-routing.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-136
+scripts/sdd_templates/verify-report.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-45
+scripts/manual_templates/ops-manual-template.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-235
+AGENTS.md
+  s_5d4a4ea0389fb9::t_da92954fcdce65 88-104,114
+  s_5d4a4ea0389fb9::t_6e00273c488aaf 105-113
+scripts/sdd_gates.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-419
+internal/httpapi/runners_test.go
+  s_b9c906e4338db9::t_47660994c277dd 790-814
+migrations/seed/022_sdd_demo.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-172
+internal/gatemcp/server.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 24,42,56,124,179,243-249
+compose.yaml
+  s_b9c906e4338db9::t_662be5912664fa 87
+  s_1953caf2fe2368::t_7114d6b82cfc90 86
+migrations/seed/021_sdd_default_full.sql
+  s_5f32d97c56d7bc::t_897344ef59495e 1-1078
+docs/proposals/sdd-without-trellis.md
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-542
+docs/proposals/sdd-three-loop-templates.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-788
+scripts/gen_sdd_solo_fix_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-421
+internal/engine/prompt_context_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 48-69
+scripts/sdd_templates/task-breakdown.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-54
+migrations/seed/028_sdd_solo.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-856
+scripts/manual_templates/ops-manual-example.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-140
+scripts/manual_templates/user-manual-example.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-140
+scripts/sdd_loop_kit.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-946
+scripts/sdd_templates/delivery.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-31
+internal/engine/gate_submit.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 58,67-69,90-122,124-128,136-137,140-154,164-165,173-174,186,192-194,206
+docs/proposals/sdd-prototype-spec.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-418
+scripts/gen_sdd_auto_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-449
+migrations/seed/020_sdd_default.sql
+  s_5f32d97c56d7bc::t_897344ef59495e 1-834
+deploy/deploy_test.go
+  s_b9c906e4338db9::t_e71aa4cc79fe41 131-136
+  s_b9c906e4338db9::t_66ad2f2dc440d0 188-190
+  s_b9c906e4338db9::t_cfc3f67dd02791 201-228
+internal/engine/node_outcome.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 68-69,86,92-93,118-122,168-178,215
+scripts/check_ops_manual_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1034
+internal/domain/workflow.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 80-88
+scripts/sdd_templates/test-case.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-58
+docs/proposals/sdd-standard-task-workflow.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-545
+internal/domain/run.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 219-222
+scripts/gen_requirement_split_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1053
+scripts/sdd_bootstrap_lib.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-681
+docs/proposals/sdd-xcloud-full-migration.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-434
+runner-opencode-fixes.patch
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-624
+internal/httpapi/server.go
+  s_b9c906e4338db9::t_0ebc543af97029 811-836,840
+docs/research/_xc_lines.txt
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-11
+scripts/patch_sdd_default_loop.py
+  s_5f32d97c56d7bc::t_897344ef59495e 1-315
+docs/proposals/sdd-team-change-requests.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-213
+internal/engine/rework_target_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-78
+docs/proposals/sdd-auto-platform-queue.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-69
+docs/proposals/sdd-standard-task-routing.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-926
+internal/engine/state_helpers_cases_test.go
+  s_5f32d97c56d7bc::t_a89d1f183e1d54 10,366-371
+scripts/check_sdd_default_full_seed.py
+  s_5f32d97c56d7bc::t_897344ef59495e 1-327
+docs/research/2026-12-08-loopforge-sdd-research-report.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1022
+scripts/sdd_templates/developer-smoke-tests.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-28
+docs/research/_neg_lines6.txt
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-8
+internal/domain/workflow_reject_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 36-70
+migrations/seed/027_sdd_team_ui.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-888
+docs/research/_neg_lines.txt
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-27
+docs/loopforge-callflow.zh-CN.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-852
+scripts/sdd_templates/e2e-report.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-42
+internal/engine/gate_submit_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 29-30,40,49-76
+docs/proposals/sdd-bootstrap-workflow.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-334
+docs/proposals/user-manual-loop.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-182
+migrations/seed/023_sdd_team.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-939
+migrations/seed/025_user_manual.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-596
+migrations/seed/030_ops_manual.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-596
+docs/proposals/sdd-a2-task-orchestration.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-345
+docs/proposals/sdd-xpulse-verification.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-93
+opencode-variant-fix.patch
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-203
+scripts/gen_sdd_bootstrap_payload.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1401
+docs/research/LoopForge_SDD_Speech_20261208.html
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-1504
+scripts/sdd_templates/prd-review.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-70
+internal/engine/run_ops.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 407-411
+docs/research/_neg_lines7.txt
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-3
+internal/httpapi/space_lanes.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 21-39,157
+internal/gatemcp/gatemcp_cases_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 45-47,55-56
+scripts/sdd_templates/prototype.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-40
+docs/proposals/sdd-default-full-workflow.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-265
+scripts/gen_sdd_full_seeds.py
+  s_5f32d97c56d7bc::t_897344ef59495e 1-1492
+scripts/check_sdd_team_variants.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-194
+migrations/seed/026_requirement_split.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-135
+scripts/check_user_manual_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1034
+scripts/gen_requirement_split_xpulse_payload.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-144
+internal/engine/node_execute.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 23,1128,1330,1822,1828-1832
+.env.example
+  s_1953caf2fe2368::t_d5107e264405f3 14-16
+  s_b9c906e4338db9::t_de64fd279790f9 35-37
+scripts/gen_sdd_demo_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-544
+scripts/gen_sdd_solo_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-347
+scripts/sdd_templates/overall-design.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-106
+docs/proposals/sdd-a1-a2-b-comparison.md
+  s_5d4a4ea0389fb9::t_882e46cdf22118 3-4
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-2,5-391
+docs/proposals/sdd-default-workflow.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-245
+scripts/sdd_templates/mr-body.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-17
+docs/research/_incoming_extract.txt
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-282
+docs/research/_ref_lines.txt
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-16
+migrations/cleanup_sdd_v2_large_workflows.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-147
+migrations/seed/029_sdd_solo_fix.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-178
+docs/proposals/sdd-a1-activity-orchestration.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-471
+docs/research/LoopForge_SDD_Report_Script_20261209.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-246
+scripts/sdd_templates/prd.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-150
+scripts/check_sdd_loops.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-676
+docs/research/LoopForge_SDD_Report_20261208.html
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-1481
+scripts/gen_user_manual_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1801
+scripts/gen_ops_manual_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1801
+docs/proposals/requirement-split-loop.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-274
+docs/proposals/requirement-split-xpulse.payload.json
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-259
+scripts/gen_sdd_default_full_seed.py
+  s_5f32d97c56d7bc::t_897344ef59495e 1-1380
+internal/repo/generic_store.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 7,247-250,253
+internal/runtime/gate_mcp.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 190
+docs/research/_neg_lines4.txt
+  s_5d4a4ea0389fb9::t_da92954fcdce65 1-3
+internal/domain/workflow_reject.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 3-6,8-12,46,56-84
+docs/proposals/sdd-team-optimizations-001-002-xpulse-test-report.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-219
+scripts/gen_sdd_team_ui_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-411
+scripts/manual_templates/user-manual-template.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-235
+scripts/check_requirement_split_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-886
+docs/capability-knowledge-rsi-guide.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-543
+docs/assets/onboarding-flow/render.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-256
+scripts/gen_sdd_team_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1401
+docs/proposals/sdd-team-phase1-generic-optimization-test-report.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-134
+docs/proposals/sdd-bootstrap.payload.json
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-517
+migrations/057_remove_legacy_sdd_templates.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-18
+scripts/check_sdd_default_seed.py
+  s_5f32d97c56d7bc::t_897344ef59495e 1-319
+docs/proposals/sdd-loop-family.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3346ef43070c68eb61eaad5a3c969a5cc1d0bd21",
+  "prompts": {},
+  "sessions": {
+    "s_0e6483b4859e79": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7bc278beffdFtDSB5InBaqNd2",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    },
+    "s_1953caf2fe2368": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d813365ebffeM5Uw8PBSemIlMH",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": null
+    },
+    "s_5d4a4ea0389fb9": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d9c48d5c6ffesUVk6hOUPsg1VV",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": null
+    },
+    "s_5f32d97c56d7bc": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8a74214effehAtx5p0tIVGukz",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    },
+    "s_b9c906e4338db9": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8c91c9f1ffeAAp2KMD1IeqJe1",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": null
+    }
+  }
+}
