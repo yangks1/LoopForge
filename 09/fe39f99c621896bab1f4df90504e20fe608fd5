@@ -1,0 +1,133 @@
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/engine/gate_submit_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-143
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/engine/run_ops.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1302
+dist/loopforge-sdd-team-routing-upgrade-20261214/manifest.sha256
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-21
+migrations/seed/028_sdd_solo.sql
+  s_5f32d97c56d7bc::t_460fed47a6cc09 13,845
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/scripts/check_sdd_loops.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-474
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/gatemcp/gatemcp_cases_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-81
+dist/sdd-team-triage.mmd
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-13
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/domain/workflow_reject.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-87
+scripts/gen_sdd_team_seed.py
+  s_5f32d97c56d7bc::t_1febfb1aab5ed5 1227
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/migrations/seed/023_sdd_team.sql
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-911
+internal/engine/node_execute.go
+  s_5f32d97c56d7bc::t_262214ca2e3110 1826
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/domain/workflow_reject_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-70
+dist/loop-intros/index.html
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-67
+dist/loopforge-sdd-team-routing-upgrade-20261214/rollback.sh.tpl
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-52
+dist/loopforge-sdd-team-routing-upgrade-20261214/README.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-132
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/scripts/gen_sdd_team_seed.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1191
+migrations/seed/027_sdd_team_ui.sql
+  s_5f32d97c56d7bc::t_460fed47a6cc09 13,877
+dist/sdd-team-flow.mmd
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-63
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/domain/run.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-359
+dist/loopforge-sdd-team-routing-upgrade-20261214/manifest.txt
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-21
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/engine/rework_target_test.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-78
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/httpapi/space_lanes.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-653
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/docs/proposals/sdd-loop-family.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-208
+dist/loopforge-sdd-team-routing-upgrade-20261214/upgrade.sh
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-236
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/engine/prompt.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-386
+scripts/sdd_loop_kit.py
+  s_5f32d97c56d7bc::t_19d65eb0b345d1 441
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/runtime/gate_mcp.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-279
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/engine/gate_submit.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-207
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/gatemcp/server.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-326
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/docs/proposals/sdd-team-failure-routing.md
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-136
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/scripts/sdd_loop_kit.py
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-911
+.gitignore
+  h_6c09b49eec510c 29
+  h_6c09b49eec510c 30-31
+migrations/seed/023_sdd_team.sql
+  s_5f32d97c56d7bc::t_460fed47a6cc09 15,928
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/engine/node_execute.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-1882
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/engine/node_outcome.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-520
+dist/loopforge-sdd-team-routing-upgrade-20261214/files/internal/domain/workflow.go
+  s_0e6483b4859e79::t_8eff6baef36bf9 1-342
+dist/loop-intros/generic-backend-delivery.html
+  h_6c09b49eec510c 1-3813
+dist/loop-intros/generic-frontend-delivery.html
+  h_6c09b49eec510c 1-3813
+dist/loop-intros/generic-product-delivery.html
+  h_6c09b49eec510c 1-3802
+dist/loop-intros/issue-fix-production.html
+  h_6c09b49eec510c 1-3813
+dist/loop-intros/ops-manual.html
+  h_6c09b49eec510c 1-3819
+dist/loop-intros/requirement-split.html
+  h_6c09b49eec510c 1-3801
+dist/loop-intros/sdd-auto.html
+  h_6c09b49eec510c 1-3811
+dist/loop-intros/sdd-demo.html
+  h_6c09b49eec510c 1-3805
+dist/loop-intros/sdd-solo-fix.html
+  h_6c09b49eec510c 1-3803
+dist/loop-intros/sdd-solo.html
+  h_6c09b49eec510c 1-3851
+dist/loop-intros/sdd-team-ui.html
+  h_6c09b49eec510c 1-3864
+dist/loop-intros/sdd-team.html
+  h_6c09b49eec510c 1-3877
+dist/loop-intros/user-manual.html
+  h_6c09b49eec510c 1-3819
+dist/mermaid.min.js
+  h_6c09b49eec510c 1-3636
+dist/sdd-team-flow.html
+  h_6c09b49eec510c 1-3877
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "09fe39f99c621896bab1f4df90504e20fe608fd5",
+  "prompts": {},
+  "humans": {
+    "h_6c09b49eec510c": {
+      "author": "yangks3 <yangks3@lenovo.com>"
+    }
+  },
+  "sessions": {
+    "s_0e6483b4859e79": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7bc278beffdFtDSB5InBaqNd2",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    },
+    "s_5f32d97c56d7bc": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8a74214effehAtx5p0tIVGukz",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
