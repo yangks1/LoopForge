@@ -1,0 +1,22 @@
+build-mirror.sh
+  s_0e6483b4859e79::t_7881a7b96913ce 352-353
+  s_0e6483b4859e79::t_2d220605b4540a 405-409
+  s_0e6483b4859e79::t_7b007c1252a245 333
+  s_0e6483b4859e79::t_94e88ae6ad75d8 330-332
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0173c0bdbe8735d0f0ee46642f6b85552b6d2dc2",
+  "prompts": {},
+  "sessions": {
+    "s_0e6483b4859e79": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7bc278beffdFtDSB5InBaqNd2",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
