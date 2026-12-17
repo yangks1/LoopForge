@@ -1,0 +1,675 @@
+internal/httpapi/runner_ws.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 162-163,175-199,345-346
+docs/research/2026-12-08-loopforge-sdd-research-report.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1022
+migrations/seed/025_user_manual.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-596
+internal/domain/issue.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 45-52
+internal/domain/runner_workspace.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 183-191,195
+webtest/tests/i18n-chat-home.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 21
+docs/research/_ref_lines.txt
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-16
+internal/engine/workflow_runner_binding.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-247
+internal/engine/artifacts.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 39,314,517-529
+internal/engine/node_execute.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 23,804-811,818-820,842-847,1822,1828-1832
+internal/repo/skill_files_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 4,17-46
+internal/httpapi/runs.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 6,31,423-439,441-448,451,529-544,546-547,549,551-556
+web/i18n.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 207,219-228
+internal/runtime/sandbox_process.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 269-274,317-334
+internal/domain/schedule_execution_usage_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 19-23
+webtest/tests/issue-drawer-detail.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 3-6,180-202,217-312
+internal/httpapi/mcp_masking_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 26-27,30,34-35,51-53,60-62
+internal/httpapi/assistant_diagnostics_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 4,103-185
+web/app/git-http-credentials.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 176
+internal/httpapi/assistant_diagnostics.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 389
+internal/httpapi/executor_models.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 41-42,242-249,258
+web/product-v4.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 33-34,36,450-451
+chatbot/src/RichContent.jsx
+  s_5f32d97c56d7bc::t_53834e85faa85e 245,248-252,254,274-276,295-296,320,861-862,865-872,919-924,926-929,932-933,1067
+web/workspace_preparation_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 57,106,127,135-136,140,144-188,222
+docs/proposals/requirement-split-xpulse.payload.json
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-259
+internal/runtime/workspace_request_slots_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-94
+docs/research/LoopForge_SDD_Report_Script_20261209.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-246
+internal/mcpclient/client.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 24-35,118,306-328,333-341,347,350,354,357,359,366,368,372-373,378,382,386,391,400,412,417
+internal/repo/analytics_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 677-703
+internal/httpapi/catalog_runner_binding_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-302
+design.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 185,262,274,418-421
+internal/domain/schedule_execution.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 60-61,64,68
+internal/engine/engine_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 3212,3300,3597
+internal/engine/runner_executor_support.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-78
+internal/domain/mcp_masking.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 3,9,11-13,15-16,35,41
+internal/repo/notifications_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 8,173-177,283-305
+internal/httpapi/cli_models_probe_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 6,185-233
+chatbot/src/SopRunPanel.jsx
+  s_5f32d97c56d7bc::t_53834e85faa85e 34,40,44-47,60,88,90,104,109,130,152-158,162
+internal/httpapi/assistant_models_pagination_e2e_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-61
+internal/runtime/workspace_reclaim_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-33
+migrations/seed/022_sdd_demo.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-172
+runner-opencode-fixes.patch
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-624
+scripts/gen_sdd_auto_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-449
+scripts/gen_sdd_full_seeds.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1492
+web/issue_attachments_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-13
+scripts/gen_sdd_solo_fix_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-421
+chatbot/src/home-welcome.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 18-19,150-166,271-274,284-285
+deploy/deploy_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 131-136,188-190,201-228
+internal/gitwork/undelivered.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 5,36-43,49,51-52,58-59,64,70,72,75,79,88,98-99,110,115,125,129,133,136,142,152-153,155,159,171-172
+internal/httpapi/runner_ws_workspace_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 83-103,554
+web/app/requirement-wizard.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 110,117-135,168,171,173,178,180
+internal/httpapi/mcp_probe_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 5-6,8,10,13,16,21,28-30,47-51,58-61,72-83,91,101-106,108-109,148-166,168-187,189-190
+docs/token-pricing.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 10
+web/platform.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 545,547-645,2218,2495,2523-2524,2537,2554,2865-2867
+internal/httpapi/issues.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 56-57,69-71,235,270-273,331-333,393-400,405,513-529,702-708
+internal/repo/issues_delete.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 93-95
+internal/engine/workspace_reclaim_failure_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-142
+internal/repo/issue_attachments_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-107
+internal/runtime/runner.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 109-117
+scripts/gen_sdd_default_full_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1380
+scripts/sdd_templates/prd-review.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-70
+internal/domain/notification.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 69-88,103-105,125-126,132-136,197-199,217-233
+internal/repo/automigrate.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 64
+webtest/tests/composer-flow.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 35,58
+docs/im-channels.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 63-81
+scripts/gen_user_manual_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1801
+scripts/sdd_templates/prd.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-150
+internal/engine/transport_events_cases_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 217,222
+internal/httpapi/stream.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 511-513
+internal/engine/workspace_checkpoint_stream.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 14,21,27-37,51-52,58-63,73-74,80-84,91-109
+internal/httpapi/project_write_access_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 51,65-98,325-346
+web/credential_summary_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-35
+web/app/approvals.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 92-104,106-107,131-145,953
+web/app/bots.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 8-10,13,15-16,34-35,97-98,112-113,118,387,418,443-445
+web/issue_bulk_delete_test.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 29
+webtest/tests/issue-drawer-actions.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 74-95
+webtest/tests/obs-charts.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 83
+internal/domain/observability.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 46-50
+internal/gitwork/workbranch.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 136,139-143,409-418,424-425,427,432-434
+internal/runtime/workspace_remove.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 4,8,10,13-32
+webtest/tests/runner-bindings.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-203
+internal/httpapi/runners_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 790-814
+scripts/workbench-seed.sh
+  s_5f32d97c56d7bc::t_53834e85faa85e 82,99
+docs/proposals/sdd-auto-platform-queue.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-69
+internal/repo/issue_attachments_mysql_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-62
+internal/httpapi/runner_artifacts.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 7,11,74-91
+internal/domain/notification_template.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 64-68
+scripts/check_sdd_team_variants.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-194
+internal/engine/conversation_workspace.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 511-515
+scripts/sdd_templates/mr-body.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-17
+internal/httpapi/assistant_workbench_references_page_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 119-166
+webtest/tests/requirements-navigation.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 19,21-25,30-35,38,47-49,53-58,64-134,317-390
+scripts/sdd_templates/delivery.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-31
+web/app/assets.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 859,861-863,869-870,872,875-894
+internal/httpapi/issue_routes_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 99-100
+web/vscode.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 16,124-126,135-142,230-232,234,236-244,246,250-259,286-303,306-307,344-345,384-385,410,433-434,510-514
+internal/httpapi/skill_files_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 310-349
+internal/notification/webhook_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-136
+scripts/sdd_templates/developer-smoke-tests.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-28
+internal/repo/notifications.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 90,198,758-765,849-861,917-919
+internal/engine/cloud_pool.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 202-207
+internal/runtime/agent_cli_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 5,200-241
+chatbot/src/HomeWelcome.jsx
+  s_5f32d97c56d7bc::t_53834e85faa85e 6,67
+docs/proposals/sdd-standard-task-workflow.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-545
+internal/engine/prompt_context_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 48-69
+internal/httpapi/skillhub_market.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 432-434,483-485,536-538,568,572-574,583-586
+internal/engine/workflow_runner_binding_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-288
+web/app/runners.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 328-358
+internal/httpapi/assistant_models_pagination_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-361
+internal/engine/issue_assets.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-129
+scripts/check_user_manual_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1034
+migrations/seed/021_sdd_default_full.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1078
+internal/httpapi/notifications.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 9-10,162-184,230-233,327-330,418,444,542-554,608
+internal/httpapi/workspace_http_cases_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 4,6,11,16,20-88
+internal/repo/models.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 903-904
+scripts/gen_requirement_split_xpulse_payload.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-144
+scripts/check_sdd_loops.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 48-49,87,90,93,126-127,131-145,245-261,346,358-365,379-390,394,398,400-415,418,422,426-430,433,437-438,441-453,455,463-577,658
+internal/httpapi/gin_helpers_decode_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 35-67
+internal/botinteraction/service.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 64
+internal/engine/prompt.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 104-108
+internal/gitwork/exclude.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 4,556,558-567,581-582
+internal/gitwork/gitwork_cases_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 88
+internal/httpapi/notifications_webhook_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-95
+docs/proposals/sdd-a2-task-orchestration.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-345
+scripts/gen_sdd_bootstrap_payload.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1401
+internal/httpapi/issue_routes.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 28-36
+scripts/gen_sdd_team_ui_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-411
+internal/httpapi/handler_edges_cases_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 427
+scripts/sdd_templates/prototype.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-40
+internal/runner/workspace_control_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 11,19-94
+docs/proposals/sdd-a1-activity-orchestration.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-471
+scripts/sdd_templates/test-case.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-58
+migrations/seed/024_sdd_auto.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-210
+internal/httpapi/issue_images.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 7,31-33,41,44,46,50,52,54,59,61,72-75,77-78
+web/app/mcp.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 52,55,58,63,67-71,74-80
+docs/capability-knowledge-rsi-guide.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-543
+docs/research/_neg_lines.txt
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-27
+scripts/sdd_bootstrap_lib.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-681
+AGENTS.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 88-114
+web/app/obs-charts.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 230-242,245,249-250,254-260
+internal/httpapi/dispatch.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 175
+web/app/issues-list.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 32,331-359,381-384
+internal/httpapi/users.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 108
+web/issue_base_branch_test.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 61
+docs/assets/onboarding-flow/render.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-256
+docs/proposals/requirement-split-loop.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-274
+webtest/tests/runs-actions.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 251-290
+docs/proposals/sdd-standard-task-routing.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-926
+internal/httpapi/catalog.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 421-424,558-561,641-643,846,1341,1522,1575-1577,1684-1688
+internal/httpapi/run_artifact_name_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 4-6,21-22,31-89
+docs/proposals/sdd-xpulse-verification.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-93
+internal/httpapi/issue_runner.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-34
+scripts/check_sdd_default_full_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-327
+internal/domain/agent.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 89-101
+internal/notification/push.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 42-43,45-47,129-165,196-198,242-245
+web/vscode.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 5-6,24-25
+web/artifacts.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 22-23,40-52
+webtest/tests/observability-delivery-pr-i18n.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 115,128
+internal/httpapi/assistant_workbench.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 99-104,276-278,396-404,747,770,825-836
+migrations/seed/028_sdd_solo.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-856
+internal/runner/outputs.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 296,298
+scripts/gen_requirement_split_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1053
+scripts/manual_templates/ops-manual-example.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-140
+internal/httpapi/assistant_conversation_attachments.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 12,14,143-247
+internal/httpapi/mcp_market.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 383-385,388-393,395
+internal/repo/workspace_checkpoints.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 272-287
+docs/proposals/sdd-without-trellis.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-542
+docs/research/_neg_lines6.txt
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-8
+internal/repo/issue_dependencies_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 33,43
+internal/httpapi/catalog_runner_binding.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-125
+web/app/observability.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 800-801,812,1608
+compose.yaml
+  s_5f32d97c56d7bc::t_53834e85faa85e 88-89
+internal/domain/token_pricing_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 34,51-73
+internal/engine/conversation_workspace_save.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 19
+internal/runtime/agent_cli.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 403-404,406-412
+web/app/runs.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 1465,3279-3280,3282,3286,3366,3422,4070-4117,4134-4135,4137,4139,4175-4178,4180-4186,4189-4208,4212-4213,4224,4227-4249
+webtest/tests/sync-schedule.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 910-934
+migrations/seed/029_sdd_solo_fix.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-178
+web/app/issue-bulk-delete.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 126
+scripts/check_sdd_default_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-319
+webtest/tests/issue-edit-return.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 46-182
+scripts/manual_templates/user-manual-example.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-140
+web/issue_attachments_test.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-127
+docs/proposals/sdd-default-full-workflow.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-265
+internal/httpapi/assistant_engines.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 18,472-483,574,588-590,603-605,665-720,744,746-750,753-757,770-771,791-792,795-809,829,831
+migrations/056_notification_delivery_mentions.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-12
+web/index.html
+  s_5f32d97c56d7bc::t_53834e85faa85e 1122
+internal/repo/users.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 509-516,553-554,581-582
+internal/domain/workflow.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 62-64,82-110
+chatbot/tests/app-render.test.jsx
+  s_5f32d97c56d7bc::t_53834e85faa85e 993
+internal/runtime/workspace_request_slots.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-90
+scripts/manual_templates/user-manual-template.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-235
+docs/proposals/sdd-bootstrap.payload.json
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-517
+deploy/bind-cli.sh
+  s_5f32d97c56d7bc::t_53834e85faa85e 14,36,75-84
+internal/engine/issue_assets_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-128
+scripts/patch_sdd_default_loop.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-315
+webtest/tests/revisions-bulk-notifications.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 131-212
+scripts/manual_templates/ops-manual-template.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-235
+internal/httpapi/bot_interactions.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 59-60
+internal/repo/analytics_pricing_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 126-143
+web/app/workbench.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 116-119,139,644-654,794,797,886,894-902,915-917,926-930,959,961,964-966,988-991,997,1033-1034,1175-1179,1241,1255,1410,1543,1668-1671,2755-2756,2758,2760-2761,2771-2772,2774
+scripts/check_requirement_split_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-886
+scripts/sdd_templates/overall-design.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-106
+web/bots.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 243
+scripts/sdd_loop_kit.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 414-415,427-428,430-451,584-598,606
+docs/research/LoopForge_SDD_Report_20261208.html
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1481
+internal/httpapi/issue_attachments_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-452
+scripts/gen_sdd_default_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1016
+internal/httpapi/mcp_probe.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 5-7,13,58-60,62-64,66-68,71-81,85-86,88-91,96-97,99,101,103-139,141
+internal/engine/workspace_checkpoint_terminal_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 84
+internal/engine/node_outputs.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 156-157
+docs/proposals/sdd-loop-family.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 140-141,143-144,149-150,155,159,161-164,205
+internal/httpapi/gin_helpers.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 73-74,79,94
+internal/mcpclient/transport.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 55,80
+internal/httpapi/assistant_mcp.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 33
+webtest/tests/bots.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 179-218
+docs/proposals/sdd-default-workflow.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-245
+migrations/seed/027_sdd_team_ui.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-888
+internal/gitwork/workspace_inspection_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-59
+internal/httpapi/codebuddy_enterprise_models.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 15-16,94
+internal/httpapi/assistant.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 93-99,644,1857-1861,1866
+internal/httpapi/assistant_subagents.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 283-285
+docs/research/_incoming_extract.txt
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-282
+internal/repo/runs.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1280-1284,1419,1441
+internal/botinteraction/channel.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 16-17,117-120
+internal/httpapi/run_workspace.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 181-191,237-243
+internal/engine/undelivered_work.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 46,51
+.env.example
+  s_5f32d97c56d7bc::t_53834e85faa85e 14-16,35-37
+internal/domain/user.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 279-283,285-316
+internal/httpapi/mcp.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 23,25,27-28
+internal/runtime/conversation_approval_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 426-499
+migrations/seed/020_sdd_default.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1,4-10,12,14-818,820-834
+web/obs_charts_test.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 266-272
+docs/proposals/sdd-team-change-requests.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-213
+internal/engine/sop_executors.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 55-60,251-256,269,285-290
+webtest/tests/i18n-schedules.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 95-102
+docs/proposals/sdd-prototype-spec.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-418
+migrations/seed/030_ops_manual.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-596
+web/app/flows.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 976-986,991-992,998-1011,1147,1150-1163,1371-1391,1507-1510,1519,1521,1523-1531,1547-1567
+web/app/assets-harness.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 670-671
+docs/api/registry.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 113
+scripts/gen_sdd_solo_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-347
+internal/repo/generic_store.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 7,247-250,253
+internal/domain/mcp_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 71-89
+internal/repo/issue_dependencies.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 42-47,65,68
+docs/proposals/user-manual-loop.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-182
+docs/proposals/sdd-three-loop-templates.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-788
+e2e/layout/conversation-header-layout.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-120
+internal/httpapi/issue_attachments.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-345
+internal/engine/repository_patch.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 6,15-17
+internal/botinteraction/channel_wecom_webhook_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-108
+web/chat-codex.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 213-214,219
+web/app.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 466,583,625-640,642-644,647,992,994,1511-1521
+scripts/sdd_templates/e2e-report.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-42
+chatbot/tests/components.test.jsx
+  s_5f32d97c56d7bc::t_53834e85faa85e 312-332
+web/app/access.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 542
+internal/runner/daemon.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 66
+docs/proposals/sdd-team-phase1-generic-optimization-test-report.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-134
+docs/research/_neg_lines4.txt
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-3
+internal/domain/bot_mentions.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-63
+internal/gitwork/workspace_inspection.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-118
+internal/repo/analytics_pricing.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 28
+web/app/agents.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 172,174,194-199,202,211,216-219,341-364,486-488,630-637,656
+internal/httpapi/cli_models_probe.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 10,251-257,270-318,320-321,324-347,349-350
+docs/research/LoopForge_SDD_Speech_20261208.html
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1504
+web/app/notification-editor.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 9-21,41,52,77,94-95
+docs/proposals/sdd-a1-a2-b-comparison.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-391
+docs/research/_xc_lines.txt
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-11
+internal/httpapi/skill_files.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 6,24-62
+internal/gitwork/workspace_exec.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 56-58
+internal/runtime/sandbox_manager.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 330-331,344,347-351,401-413,421-427
+webtest/tests/i18n-english-surface.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 459,466-467,487
+internal/domain/bot_mentions_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-45
+internal/domain/token_pricing.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 102-121,130-131,168-171
+internal/engine/repository_workspace.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 683-685
+internal/repo/issue_attachments.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-207
+migrations/seed/026_requirement_split.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-135
+web/issue_delete_test.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 32,46-47
+internal/httpapi/server.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 460-461,811-836,840,940-941,957
+internal/httpapi/runner_preview.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 155
+webtest/tests/access-guides.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 19-31
+internal/runner/control.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 127,174-186,206-214
+webtest/tests/workbench-credentials.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 48-138,191-228,496-573
+docs/proposals/sdd-team-optimizations-001-002-xpulse-test-report.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-219
+scripts/gen_ops_manual_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1801
+internal/engine/run_ops.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 408-411,1032-1037
+internal/gitwork/git.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 90-91
+internal/runtime/conversation_approval.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 5,7,98-100,150-196
+scripts/gen_sdd_demo_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-544
+internal/engine/run_start.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 182-186,216-221,238-240,351
+internal/engine/state_helpers_cases_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 10,366-371
+internal/httpapi/assistant_diagnostic_evidence.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 16-19,263-270,282-284,327-328,354,356-357,359-361,363-382,384,501
+internal/httpapi/agent_tool_mcp.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 246
+internal/httpapi/project_write_access.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 6,419-421,429-431,447-449,470-472,501-504,511-512,514-524,526-528,530-531
+internal/repo/run_issue_assets.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-69
+scripts/sdd_templates/task-breakdown.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-54
+chatbot/tests/conversation-header-layout.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 164-185
+migrations/seed/023_sdd_team.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 15,17,593-607,615,672,674,676,695,697-700,712,716-725,747,757,771-775,788,798,808,858,868,898,908,928
+internal/domain/notification_workflow.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 62
+migrations/056_issue_attachments.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-23
+docs/proposals/sdd-bootstrap-workflow.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-334
+e2e/api/20-issues.test.mjs
+  s_5f32d97c56d7bc::t_53834e85faa85e 85-128
+internal/engine/run_preflight.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 54-56,170-172,241-243
+migrations/cleanup_sdd_v2_large_workflows.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-147
+internal/repo/skill_files.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 6,100-102,126-127,135,143-163
+internal/engine/workspace_cleanup.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 269-270
+docs/research/_neg_lines7.txt
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-3
+scripts/workbench-dev.sh
+  s_5f32d97c56d7bc::t_53834e85faa85e 27-41,47-50
+internal/httpapi/mcp_market_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 216
+internal/botinteraction/channel_wecom_webhook.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-178
+docs/proposals/sdd-xcloud-full-migration.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-434
+scripts/check_ops_manual_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-1034
+internal/engine/sop_executors_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 576-618
+web/app/issue-attachments.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-649
+web/app/composer.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 13,17,21-24,26,28-96,98-99,106-107,112,323,326-327,398,428-429,507-510,523,549,574,577
+docs/loopforge-callflow.zh-CN.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-852
+scripts/sdd_gates.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-419
+internal/repo/issue_images.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 45,72
+internal/repo/notification_workflows.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 28-36
+scripts/sdd_templates/verify-report.md
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-45
+chatbot/src/styles.css
+  s_5f32d97c56d7bc::t_53834e85faa85e 101-112,1236-1240,3297
+migrations/057_remove_legacy_sdd_templates.sql
+  s_5f32d97c56d7bc::t_53834e85faa85e 1-18
+internal/engine/human_context.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 101-103,105,107-112
+web/app/issue-drawer.js
+  s_5f32d97c56d7bc::t_53834e85faa85e 36,72,216-226,518,539,558,599-679,704-724,726-784,786,842,861,1091-1116,1119-1121,1128-1129,1131,1360
+internal/runtime/runtime_test.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 29,57-156,160-162,501-532
+internal/tracker/service.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 1908
+internal/httpapi/run_workspace_edit.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 104-110,143
+internal/gitwork/patch.go
+  s_5f32d97c56d7bc::t_53834e85faa85e 6,130-133,138,145-152,156-160,163,167,184-185,188,190-192,203-204,210,214,220,226,229,243,245,248
+scripts/gen_sdd_team_seed.py
+  s_5f32d97c56d7bc::t_53834e85faa85e 37,73,78,94,251-256,258,263-267,269,272,275,337-371,374-375,377-395,412-458,464-465,469,474,528,570-572,600,605-609,613,663,721,748,754-757,768,784,830,839,851,868,884,890-891,894-897,903-904,963-965,1001-1002,1048-1049,1069-1070,1081-1082,1087,1093,1125-1127,1142,1148-1150,1152-1159,1161-1169,1176-1183,1185-1188,1206,1208-1209,1211-1212,1227,1236-1306,1311,1317,1334,1345-1346,1349,1379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a6529343a2c4a0b6286af63ae2e2bebbd1a3d98e",
+  "prompts": {},
+  "sessions": {
+    "s_5f32d97c56d7bc": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8a74214effehAtx5p0tIVGukz",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
