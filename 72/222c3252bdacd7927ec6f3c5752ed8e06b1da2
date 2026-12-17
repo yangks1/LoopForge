@@ -1,0 +1,31 @@
+AGENTS.md
+  s_69d39cae6c35e7::t_887a3c8103a52a 105-113
+.env.example
+  s_0e6483b4859e79::t_9e46ddf5480594 14
+docs/loopforge-callflow.zh-CN.md
+  s_0e6483b4859e79::t_d2abc60c5c9ae5 149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "72222c3252bdacd7927ec6f3c5752ed8e06b1da2",
+  "prompts": {},
+  "sessions": {
+    "s_0e6483b4859e79": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7bc278beffdFtDSB5InBaqNd2",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    },
+    "s_69d39cae6c35e7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d808c7d9bffe4YmPY8S0hNQpyI",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
