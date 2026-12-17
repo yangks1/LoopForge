@@ -1,0 +1,25 @@
+deploy/bind-cli.sh
+  s_0e6483b4859e79::t_438f7ab84868a0 14,36
+deploy/deploy_test.go
+  s_0e6483b4859e79::t_438f7ab84868a0 192
+internal/repo/generic_store.go
+  s_0e6483b4859e79::t_438f7ab84868a0 246
+internal/httpapi/server.go
+  s_0e6483b4859e79::t_438f7ab84868a0 814
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2fdc2175d745d15772b8797df4960e4f1b0dda7f",
+  "prompts": {},
+  "sessions": {
+    "s_0e6483b4859e79": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7bc278beffdFtDSB5InBaqNd2",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
