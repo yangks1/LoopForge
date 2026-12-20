@@ -1,0 +1,110 @@
+CHANGELOG.md
+  h_6c09b49eec510c 5-15
+chatbot/src/api.js
+  h_6c09b49eec510c 28
+chatbot/src/operations.js
+  h_6c09b49eec510c 15-37,45
+chatbot/src/useChat.js
+  h_6c09b49eec510c 13,15,1224,1373,1533-1535,1537,1543-1546,1550-1551,1553,1560,1563-1566,1568,1620-1647,1649,1651,1657,1695
+chatbot/tests/hooks.test.jsx
+  h_6c09b49eec510c 407-408,1736-1861,1867,1870,1875-1877,1931
+compose.yaml
+  h_6c09b49eec510c 48,94
+docs/deployment.md
+  h_6c09b49eec510c 72,374-383
+e2e/layout/schedule-groups-layout.test.mjs
+  h_6c09b49eec510c 9-10
+e2e/unit/flow-designer.test.mjs
+  h_6c09b49eec510c 56
+internal/domain/runner.go
+  h_6c09b49eec510c 198-207,631-653,919
+internal/engine/engine_test.go
+  h_6c09b49eec510c 2826-2829,2839
+internal/engine/evolution_safety_test.go
+  h_6c09b49eec510c 229,232,240,249
+internal/engine/node_execute.go
+  h_6c09b49eec510c 994,1008,1204,1213,1458-1462
+internal/engine/node_outcome.go
+  h_6c09b49eec510c 146-147
+internal/engine/run_recovery.go
+  h_6c09b49eec510c 245-248,250-252,257,263-332,399-408,417-431,433
+internal/engine/runner_cases_test.go
+  h_6c09b49eec510c 43-55,253,257,265,273,278
+internal/engine/runner_dispatch.go
+  h_6c09b49eec510c 209,328,479,528,731,752,832-840,879,894
+internal/engine/runner_recovery_test.go
+  h_6c09b49eec510c 1-291
+internal/engine/runner_terminal_cases_test.go
+  h_6c09b49eec510c 62,65,100-101,112-113
+internal/engine/workflow_routing_test.go
+  h_6c09b49eec510c 1233,1236-1238,1241-1242,1258-1259,1263-1265,1277-1278
+internal/gitwork/auth_test.go
+  h_6c09b49eec510c 167-170
+internal/httpapi/assistant_generation.go
+  h_6c09b49eec510c 38-39,83-86,220,729-731
+internal/httpapi/assistant_receipt_test.go
+  h_6c09b49eec510c 1-147
+internal/httpapi/assistant_session.go
+  h_6c09b49eec510c 7,13,442-449,582-585,608,611-614,650-722,789-792,810
+internal/httpapi/assistant_session_recent_test.go
+  h_6c09b49eec510c 335-388
+internal/httpapi/assistant_transcript_test.go
+  h_6c09b49eec510c 195-198,208-210
+internal/httpapi/evolution_test.go
+  h_6c09b49eec510c 75-80
+internal/httpapi/insight_skill_test.go
+  h_6c09b49eec510c 121-125
+internal/httpapi/project_write_access.go
+  h_6c09b49eec510c 470-474,517-520,524
+internal/httpapi/project_write_access_test.go
+  h_6c09b49eec510c 14,239-277
+internal/httpapi/skill_files.go
+  h_6c09b49eec510c 24-27,52
+internal/repo/assistant.go
+  h_6c09b49eec510c 24,258-263,271-280,334-335
+internal/repo/assistant_generations.go
+  h_6c09b49eec510c 206-211,220-222
+internal/repo/assistant_session_version_test.go
+  h_6c09b49eec510c 1-79
+internal/repo/assistant_shared.go
+  h_6c09b49eec510c 126-127,279-287
+internal/repo/run_lease_test.go
+  h_6c09b49eec510c 57-105
+internal/repo/runner_store_test.go
+  h_6c09b49eec510c 291-318
+internal/repo/runners.go
+  h_6c09b49eec510c 582-585,603,733-735,889-891,895-899,1127-1128,1141-1166
+internal/repo/runs.go
+  h_6c09b49eec510c 1474-1475,1486-1488,1515-1532
+internal/runner/daemon.go
+  h_6c09b49eec510c 762,766-768,788-790,1729
+internal/runner/exec.go
+  h_6c09b49eec510c 65-66,80-81,108-114,117-121,127,325
+internal/runner/exec_edges_cases_test.go
+  h_6c09b49eec510c 123-136
+internal/runtime/conversation_process.go
+  h_6c09b49eec510c 1105,1108-1113,1116-1119,1122-1126,1128,1131-1138,1141-1148,1150,1153-1164,1166-1168,1170-1178
+internal/runtime/conversation_process_test.go
+  h_6c09b49eec510c 535-547,556-567,570-575,578,581-585
+internal/runtime/docker_cases_test.go
+  h_6c09b49eec510c 34-61
+internal/runtime/remote_sandbox.go
+  h_6c09b49eec510c 30-38
+internal/runtime/runtime.go
+  h_6c09b49eec510c 116,120-121
+internal/runtime/sandbox_docker.go
+  h_6c09b49eec510c 187-190,240-248,259-263
+skills/report-workflow-usage/scripts/report_usage.py
+  h_6c09b49eec510c 44-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "46f272a32d09298c50af1f47ffbd4dd4c54f696a",
+  "prompts": {},
+  "humans": {
+    "h_6c09b49eec510c": {
+      "author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
