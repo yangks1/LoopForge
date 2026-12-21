@@ -1,0 +1,23 @@
+web/markdown_anchor_test.js
+  s_d6a9dd35bb1e82::t_21dde722fdb0c3 14-27,33-41,44-45,71-72,74-85,97-98,104-117
+web/artifacts.css
+  s_d6a9dd35bb1e82::t_c6c4d2cb82b4c3 82-83
+web/app.js
+  s_d6a9dd35bb1e82::t_7d153350d94253 773-803,813
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c04cb6261a608f1e70b21e6da783c08a2eb22c9f",
+  "prompts": {},
+  "sessions": {
+    "s_d6a9dd35bb1e82": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6c03ac4effdh3fl6r8HXxkjXd",
+        "model": "deepseek-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
