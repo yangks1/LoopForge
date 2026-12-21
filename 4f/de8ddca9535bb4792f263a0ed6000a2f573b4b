@@ -1,0 +1,29 @@
+internal/repo/runner_task_expiry_mysql_test.go
+  s_5b377e7e4587ca::t_8910d74868101d 1-188
+internal/repo/runner_task_expiry_sweep_test.go
+  s_5b377e7e4587ca::t_8c4a1dc215ecf7 1-85
+internal/repo/runners.go
+  s_5b377e7e4587ca::t_c13a9d858809cc 691-693,701,707
+  s_5b377e7e4587ca::t_d712511fa5d3ad 15,695-700,702-706,708-715,717,722,738
+  s_5b377e7e4587ca::t_1f0229150b2706 888-902,912,914,946-950,952-958,960-961,964-965,967-970,983-999,1006
+migrations/057_runner_task_status_updated_index.sql
+  s_5b377e7e4587ca::t_c6a581f016702d 1-12
+internal/repo/models.go
+  s_5b377e7e4587ca::t_2c8407ae998fef 573,581
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4fde8ddca9535bb4792f263a0ed6000a2f573b4b",
+  "prompts": {},
+  "sessions": {
+    "s_5b377e7e4587ca": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d68494e93ffdgBh3ibBjgFQoPJ",
+        "model": "deepseek-v4.1-flash-fast"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
