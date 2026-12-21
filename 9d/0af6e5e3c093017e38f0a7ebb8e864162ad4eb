@@ -55,6 +55,7 @@ internal/runner/daemon.go
 internal/engine/run_ops.go
   s_d6a9dd35bb1e82::t_d6897a29d117cb 385-389
   s_d6a9dd35bb1e82::t_1bce146f05fa53 422-423
+  s_d6a9dd35bb1e82::t_287fa6756cb566 412
 internal/observability/hooks.go
   s_d6a9dd35bb1e82::t_42415dbc9f7339 336
 internal/httpapi/assistant_workbench.go
