@@ -1,0 +1,98 @@
+internal/engine/run_events.go
+  s_d6a9dd35bb1e82::t_05e53fff4dc74e 221,301
+  s_d6a9dd35bb1e82::t_61d8584eaa946e 18-26,28
+internal/httpapi/runners.go
+  s_d6a9dd35bb1e82::t_1ed8caa676b6ed 992
+internal/engine/human_context.go
+  s_d6a9dd35bb1e82::t_523b3776e9b724 30,63-73
+  s_d6a9dd35bb1e82::t_dc4a02e4f052f3 27-29
+  s_d6a9dd35bb1e82::t_cf3734fc3a6ba0 12-19,23-26,32,49,51
+internal/runner/result_clip_utf8_test.go
+  s_d6a9dd35bb1e82::t_1a41130b9d5f3f 1-21
+internal/repo/analytics_failure_utf8_test.go
+  s_d6a9dd35bb1e82::t_eb1e24ca5f03b2 1-24,26-29
+  s_d6a9dd35bb1e82::t_dcc1d6c99bf2bb 25
+internal/engine/state_helpers_cases_test.go
+  s_d6a9dd35bb1e82::t_c858aa3e835808 10
+  s_d6a9dd35bb1e82::t_6fa1f711a5d44d 366-369
+internal/httpapi/runner_binary.go
+  s_d6a9dd35bb1e82::t_070ac65c7b95de 17-18,207
+internal/runtime/git_preparation_fallback.go
+  s_d6a9dd35bb1e82::t_412cc635e6b2ea 44
+internal/botinteraction/inbound.go
+  s_d6a9dd35bb1e82::t_c4b87424e18e7a 67
+internal/runtime/runner.go
+  s_d6a9dd35bb1e82::t_3c802304b69890 358,385
+internal/observability/clip_utf8_test.go
+  s_d6a9dd35bb1e82::t_00d868ccb0487a 1-21
+internal/preview/service.go
+  s_d6a9dd35bb1e82::t_65a150aa69d187 778
+internal/repo/analytics.go
+  s_d6a9dd35bb1e82::t_ccc4b7ef9b568b 1532
+internal/gongfeng/oauth.go
+  s_d6a9dd35bb1e82::t_da8c301d894b44 242
+  s_d6a9dd35bb1e82::t_91ea77ef41f4b7 19
+internal/runtime/protocol_tools.go
+  s_d6a9dd35bb1e82::t_af7a9c451815c2 255
+internal/domain/text_clip.go
+  s_d6a9dd35bb1e82::t_90710d3e2b9819 45-48
+  s_d6a9dd35bb1e82::t_e503283a2ac2e7 1-44,49-52
+internal/runtime/conversation_sandbox.go
+  s_d6a9dd35bb1e82::t_bd4be7e2e6b42e 4,336
+internal/runner/detect.go
+  s_d6a9dd35bb1e82::t_36265ad3ce623e 225
+internal/engine/node_execute.go
+  s_d6a9dd35bb1e82::t_5eccdad341d62a 1546,1831
+  s_d6a9dd35bb1e82::t_3428078174e9c6 1444
+internal/runtime/cli_live_config.go
+  s_d6a9dd35bb1e82::t_ca616d5f759deb 12-13,88
+internal/repo/runs.go
+  s_d6a9dd35bb1e82::t_cd4e54d9e4c5fb 839,1299-1303,1306
+internal/repo/run_admission.go
+  s_d6a9dd35bb1e82::t_04c399043af7b0 512
+internal/runner/daemon.go
+  s_d6a9dd35bb1e82::t_6f398d6e92253e 1691
+internal/engine/run_ops.go
+  s_d6a9dd35bb1e82::t_d6897a29d117cb 385-389
+  s_d6a9dd35bb1e82::t_1bce146f05fa53 422-423
+internal/observability/hooks.go
+  s_d6a9dd35bb1e82::t_42415dbc9f7339 336
+internal/httpapi/assistant_workbench.go
+  s_d6a9dd35bb1e82::t_1beb113c5e3254 894,1480
+internal/httpapi/stream.go
+  s_d6a9dd35bb1e82::t_f767f822a3c313 523
+internal/runner/exec.go
+  s_d6a9dd35bb1e82::t_6446b61b2f5c6b 180,291,311
+internal/runtime/workspace_preparation.go
+  s_d6a9dd35bb1e82::t_3f9f4e8cf844cd 450
+internal/engine/human_context_utf8_test.go
+  s_d6a9dd35bb1e82::t_3d547323935875 1-112
+internal/domain/text_clip_test.go
+  s_d6a9dd35bb1e82::t_7ed309b1c8157e 1-76
+internal/repo/bot_retention.go
+  s_d6a9dd35bb1e82::t_48c0160199af04 258
+internal/engine/prompt.go
+  s_d6a9dd35bb1e82::t_b025a7d03e2d96 273
+internal/runtime/browser.go
+  s_d6a9dd35bb1e82::t_2f96ee684b5253 242
+internal/runtime/sandbox_docker.go
+  s_d6a9dd35bb1e82::t_deef4cd3e241af 620
+internal/domain/notification_template.go
+  s_d6a9dd35bb1e82::t_abcfce9dff4e31 107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d0af6e5e3c093017e38f0a7ebb8e864162ad4eb",
+  "prompts": {},
+  "sessions": {
+    "s_d6a9dd35bb1e82": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6c03ac4effdh3fl6r8HXxkjXd",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
