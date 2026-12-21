@@ -1,0 +1,31 @@
+web/app.js
+  s_d6a9dd35bb1e82::t_78c2c65064013c 429,629-630,635,761-776,778-783
+  s_d6a9dd35bb1e82::t_e036b8ac0020bf 631-634
+  s_d6a9dd35bb1e82::t_f9f743564694c5 427-428
+  s_d6a9dd35bb1e82::t_baf00bdc0b1743 430
+  s_d6a9dd35bb1e82::t_3a3907f2f5d1ee 777
+  s_d6a9dd35bb1e82::t_34a8df6cf105cb 438,545-550,1304
+web/markdown_anchor_test.js
+  s_d6a9dd35bb1e82::t_f0a15b7cb15d45 1-37,40-64,68-71
+  s_d6a9dd35bb1e82::t_bd218ede505fef 65
+  s_d6a9dd35bb1e82::t_afc18e302e9d77 38-39
+  s_d6a9dd35bb1e82::t_00cd34b1c95434 66-67
+web/markdown_anchor_test.go
+  s_d6a9dd35bb1e82::t_2ca9024013aed6 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3859b42bd402b1a70643002e5a4d765f22861007",
+  "prompts": {},
+  "sessions": {
+    "s_d6a9dd35bb1e82": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6c03ac4effdh3fl6r8HXxkjXd",
+        "model": "deepseek-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
