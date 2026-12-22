@@ -1,0 +1,23 @@
+web/extensions/agentflow-workspace/extension.js
+  s_c6fdeb68d3b7ec::t_d7280e21411ee1 665-688,691-694,768
+web/vscode.js
+  s_c6fdeb68d3b7ec::t_ecf2222852c24b 501-514
+web/workspace_preparation_test.go
+  s_c6fdeb68d3b7ec::t_581df77483c315 144-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "066b3fe57479568d8d9ab04bc3ad649c2fb1458a",
+  "prompts": {},
+  "sessions": {
+    "s_c6fdeb68d3b7ec": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d62ba6ef1ffdQtYBBVAhk5zDju",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
