@@ -498,7 +498,20 @@
         if (!pending) return;
         try {
           disposable = createWorkbench(workbench,uriMod,workspaceReadOnly,repositories,workspaceChanges);
-          await workbench.commands.executeCommand('agentflow.workspaceReady');
+          // The extension host can still be activating when the workbench is
+          // handed back. Its readiness command may become available a moment
+          // later, so retry transient "command not found" errors.
+          for (let attempt = 0; ; attempt++) {
+            try {
+              await workbench.commands.executeCommand('agentflow.workspaceReady');
+              break;
+            } catch (err) {
+              const message = String(err?.message || err || '');
+              if (!pending || !/agentflow\.workspaceReady.*not found/i.test(message)) throw err;
+              await new Promise(resolve => setTimeout(resolve, Math.min(100 * (attempt + 1), 500)));
+              if (!pending) return;
+            }
+          }
           if (!pending) return;
           pending = false;
           clearTimeout(timer);

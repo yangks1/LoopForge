@@ -662,12 +662,36 @@ function registerWorkspaceTerminal(context,runId){
 }
 
 function activate(context) {
-  const folder = vscode.workspace.workspaceFolders && vscode.workspace.workspaceFolders[0];
-  const runId = folder && folder.uri.authority ? decodeURIComponent(folder.uri.authority) : '';
-  if (!runId) {
-    vscode.window.showErrorMessage(workspaceText('缺少 Run ID，无法打开 LOOP 工作区','No run ID was provided for the LOOP workspace.'));
+  let resolveReady;
+  const ready = new Promise(resolve => { resolveReady = resolve; });
+  // Register the readiness command before the workspace folder is resolved:
+  // command activation can run while VS Code is still opening the virtual folder.
+  context.subscriptions.push(vscode.commands.registerCommand('agentflow.workspaceReady', async () => {
+    const fs = await ready;
+    if (fs) await fs._entries();
+  }));
+  let started = false;
+  const start = () => {
+    if (started) return true;
+    const folder = vscode.workspace.workspaceFolders && vscode.workspace.workspaceFolders[0];
+    const runId = folder && folder.uri.authority ? decodeURIComponent(folder.uri.authority) : '';
+    if (!runId) return false;
+    started = true;
+    resolveReady(setupWorkspace(context, folder, runId));
+    return true;
+  };
+  if (start()) return;
+  if (typeof vscode.workspace.onDidChangeWorkspaceFolders === 'function') {
+    const subscription = vscode.workspace.onDidChangeWorkspaceFolders(() => {
+      if (start()) subscription.dispose();
+    });
+    context.subscriptions.push(subscription);
     return;
   }
+  vscode.window.showErrorMessage(workspaceText('缺少 Run ID，无法打开 LOOP 工作区','No run ID was provided for the LOOP workspace.'));
+}
+
+function setupWorkspace(context, folder, runId) {
   registerWorkspaceTerminal(context,runId);
   const names = repositoryNames(context);
   const initialChanges = configuredChanges();
@@ -697,7 +721,6 @@ function activate(context) {
   context.subscriptions.push(decorations);
   context.subscriptions.push(vscode.workspace.registerFileSystemProvider('agentflow', fs, { isCaseSensitive: true, isReadonly: uriQuery(folder.uri).get('writable') !== '1' }));
   context.subscriptions.push(vscode.workspace.registerFileSystemProvider(BASE_SCHEME, baseFs, { isCaseSensitive: true, isReadonly: true }));
-  context.subscriptions.push(vscode.commands.registerCommand('agentflow.workspaceReady', async () => { await fs._entries(); }));
   if (typeof vscode.workspace.registerFileSearchProvider === 'function') {
     context.subscriptions.push(vscode.workspace.registerFileSearchProvider('agentflow', {
       async provideFileSearchResults(query) {
@@ -742,6 +765,7 @@ function activate(context) {
   }));
   decorations.fire(undefined);
   startStatusAutoRefresh(context, runId, fs, baseFs, controls, decorations);
+  return fs;
 }
 
 exports.activate = activate;

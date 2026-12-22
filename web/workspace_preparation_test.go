@@ -141,6 +141,23 @@ async function openIDE({ status, readOnly = false, preparation, language, editor
   warm.terminal.onclick();
   assert.deepEqual(warm.commands, ['agentflow.newTerminal']);
 
+  let readyAttempts = 0;
+  const lateExtension = await openIDE({ status: 'ready', editorReady: () => {
+    readyAttempts++;
+    if (readyAttempts === 1) return Promise.reject(new Error("command 'agentflow.workspaceReady' not found"));
+    return Promise.resolve();
+  } });
+  lateExtension.startWorkbench();
+  await lateExtension.settle();
+  assert.equal(readyAttempts, 1);
+  assert.equal(lateExtension.terminal.disabled, true, 'the editor must wait while the readiness command is retried');
+  assert.match(lateExtension.status.textContent, /正在加载内容/);
+  lateExtension.advance(100);
+  await lateExtension.settle();
+  assert.equal(readyAttempts, 2, 'a transient missing extension command must be retried');
+  assert.equal(lateExtension.terminal.disabled, false);
+  assert.match(lateExtension.status.textContent, /任务 IDE · 可编辑/);
+
   const slow = await openIDE({ status: 'ready' });
   slow.advance(12000);
   await slow.settle();
