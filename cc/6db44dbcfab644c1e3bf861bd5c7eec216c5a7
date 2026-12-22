@@ -1,0 +1,21 @@
+opencode.json
+  s_53f8f497ca70d7::t_2078381ff13af2 1-6
+.opencode/instructions/loop-cycle-testing.md
+  s_53f8f497ca70d7::t_3f2b8d9eae586b 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cc6db44dbcfab644c1e3bf861bd5c7eec216c5a7",
+  "prompts": {},
+  "sessions": {
+    "s_53f8f497ca70d7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d64374fdeffdlR1GNzP7HVOTNP",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "yangks3 <yangks3@lenovo.com>"
+    }
+  }
+}
